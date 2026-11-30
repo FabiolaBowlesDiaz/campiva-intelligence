@@ -6,7 +6,7 @@ tipo: alerta-mercado
 vertical: nutricion-animal
 pais: LATAM
 score: 7.9
-destacado: true
+destacado: false
 lectura: "Para esta casa, la oferta de harina sigue siendo abundante, pero el precio dejó de reflejarlo. En trece ruedas la harina de Chicago subió 13,3% y el aceite cayó: la molienda volvió a apoyarse en la harina. El mercado atribuye la suba a la demanda europea antes de la ley contra la deforestación, a las compras chinas y a compras de fondos. Nada de eso cambia el balance del año, pero sí cambia el costo de la ración del primer trimestre. Quien compra harina para alimento balanceado ya no tiene el tiempo a favor que tenía hace diez días."
 cifras:
   - label: "Harina de soya Chicago, posición diciembre"

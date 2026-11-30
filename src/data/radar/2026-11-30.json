@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-11-30",
+  "items": [
+    {
+      "titular": "La harina de soya argentina cobra US$ 25 por tonelada más que la brasileña y Europa ya se lleva más de la mitad",
+      "resumen": "El FOB argentino llegó a US$ 412,6/t a mitad de semana y la brecha promedio de noviembre supera 7,2%, la más alta en cuatro años. En las últimas cinco semanas la UE explicó más de la mitad de la harina argentina con destino declarado (40% en 2025), a un mes de que rija la ley europea contra la deforestación.",
+      "fuente": "Bolsa de Comercio de Rosario, Informativo Semanal, 26 de noviembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/la-harina-de-0",
+      "vertical": "soya",
+      "pais": "AR",
+      "impacto": "alto",
+      "score": 8.0
+    },
+    {
+      "titular": "Bolivia: el diésel baja a Bs 18,86 por litro desde el 30 de noviembre",
+      "resumen": "La ANH actualizó el precio final regulado del diésel desde las 00:00 del 30/11, con la metodología del Decreto Supremo 5716. El 24/11 había pasado de Bs 17,95 a Bs 20,57; el nuevo precio queda 8,3% por debajo de ese nivel y 5,1% por encima del anterior (cálculo Campiva).",
+      "fuente": "Agencia Nacional de Hidrocarburos vía eju.tv, 30 de noviembre de 2026",
+      "url": "https://eju.tv/2026/11/el-diesel-baja-a-bs-1886-por-litro-desde-este-lunes-la-anh-ajusto-el-precio/",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "alto",
+      "score": 7.1
+    },
+    {
+      "titular": "La soya toca su máximo en un mes en Chicago, pero el real fuerte le quita hasta R$ 5 por saca al productor brasileño",
+      "resumen": "Chicago enero cerró el 27/11 en 465,27 US$/t (12,66 US$/bu) en una rueda abreviada. El dólar cayó 4,04% a R$ 5,51 y la soja disponible en los puertos pasó de R$ 171 a R$ 168-169 por saca; Brasil ya vendió por anticipado unos 75 Mt de la cosecha 2026/27.",
+      "fuente": "Notícias Agrícolas (con Brandalizze Consulting), 27 de noviembre de 2026; SAGyP, Informe Diario del 27/11",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432122-soja-sobe-forte-em-chicago-nesta-6-27-mas-tombo-do-dolar-tira-ate-r-5-sc-dos-precos-no-brasil.html",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "alto",
+      "score": 6.9
+    },
+    {
+      "titular": "Fertilizantes para 2027: la urea afloja y el fosfato sigue caro",
+      "resumen": "En puertos de Brasil la urea granulada cotizó US$ 450/t CFR y el MAP unos US$ 840/t (SLC Agrícola y CommodityScope, 19-26/11). Según Tellus Brasil al 27/11, una tonelada de MAP importado cuesta 34,5 bolsas de soja de 60 kg, contra 18,7 bolsas la urea.",
+      "fuente": "AgroLatam (con FAO, SLC Agrícola, CommodityScope y Tellus Brasil), 28 de noviembre de 2026",
+      "url": "https://www.agrolatam.com/mercados-latam/fertilizantes-2027-la-urea-podria-bajar-de-precio-pero-los-fosfatados-seguirian-siendo-caros/",
+      "vertical": "insumos",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "Itaú BBA recorta la molienda de caña del centro-sur de Brasil a 620 Mt por las lluvias de El Niño",
+      "resumen": "El banco bajó su estimación para 2026/27 de 645 a 620 millones de toneladas y anticipa una zafra más larga que restaría caña a 2027/28 (estimada en 660 Mt). El azúcar #11 de marzo subió 46 puntos (+2,51%) el 27/11, a 18,80 ¢/lb.",
+      "fuente": "Reuters vía Notícias Agrícolas, 27 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432090-itau-bba-reduz-previsao-de-moagem-de-cana-no-centro-sul-em-2627-por-chuvas-excessivas.html",
+      "vertical": "azucar",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "El Niño en Ecuador: 34 fallecidos y más de 2.200 eventos adversos ponen en riesgo banano, cacao y arroz",
+      "resumen": "La Secretaría Nacional de Gestión de Riesgos informó el 28/11 que las inundaciones y deslizamientos afectan a las 24 provincias desde la alerta roja del 29/08; las inundaciones son cerca de 60% de los eventos. Todavía no hay una cuantificación de pérdidas agropecuarias.",
+      "fuente": "AgroLatam (con la SNGR vía Infobae), 29 de noviembre de 2026",
+      "url": "https://www.agrolatam.com/agricultura-latam/el-nino-golpea-a-ecuador-34-muertos-y-alerta-para-el-agro-latinoamericano/",
+      "vertical": "clima",
+      "pais": "EC",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "Brasil siembra 89,43% de la soya 2026/27, por delante de la media histórica",
+      "resumen": "Pátria AgroNegócios informó el 27/11 un avance de 89,43% del área, contra 86,97% un año antes y 86,57% de promedio. Resta el extremo norte y el sur; la consultora señala clima menos favorable en el Nordeste al entrar diciembre y una buena ventana para el maíz de segunda.",
+      "fuente": "Reuters vía Notícias Agrícolas (Pátria AgroNegócios), 27 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432129-plantio-de-soja-no-brasil-avanca-para-8943-da-area-diz-patria-agronegocios.html",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "Perú: las agroexportaciones crecen 1,2% hasta septiembre y las frutas 13,8%",
+      "resumen": "Según Midagri, las agroexportaciones sumaron US$ 9.898 millones entre enero y septiembre de 2026 (+1,2%) y cerrarían el año cerca de US$ 15.000 millones. Las frutas llegaron a US$ 5.317 millones (+13,8%; Mincetur), con arándano +24,1% y uva +23,4%.",
+      "fuente": "AgroLatam (con Midagri y Mincetur), 26 de noviembre de 2026",
+      "url": "https://www.agrolatam.com/peru/actualidad-peru/peru-recupera-la-confianza-empresarial-y-apunta-a-duplicar-sus-agroexportaciones-hacia-2031/",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El Brent cierra en US$ 95,44 y logra su primera suba semanal de noviembre antes de la reunión de la OPEP+",
+      "resumen": "El contrato de enero bajó US$ 1,13 (−1,2%) el 27/11, pero ganó cerca de 3% en la semana; el WTI cerró en US$ 83,08. El mercado espera la definición de cuotas de la OPEP+ para 2027.",
+      "fuente": "Reuters vía EnergyNow, 27 de noviembre de 2026",
+      "url": "https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 5.7
+    },
+    {
+      "titular": "El café sube en Nueva York y Londres, pero el real fuerte presiona el precio físico en Brasil",
+      "resumen": "El arábica de marzo cerró el 27/11 en 275,55 ¢/lb y el robusta de enero en US$ 2.946/t (+3,1% a 3,3% en Londres). Con el dólar a R$ 5,51 (−4,04%), las ganancias externas no llegaron completas al mercado físico brasileño.",
+      "fuente": "Notícias Agrícolas, 27 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432117-cafe-dispara-em-ny-e-londres-mas-tombo-do-dolar-frente-ao-real-pressiona-precos-no-brasil.html",
+      "vertical": "cafe",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 5.6
+    },
+    {
+      "titular": "Argentina: la actividad agropecuaria cae 9,6% interanual en octubre, pero acumula +5,3% en el año",
+      "resumen": "El Índice General de Actividad de Orlando J. Ferreres & Asociados marca −12,3% en agricultura y −6,4% en ganadería en octubre, contra una base alta de 2025. La economía general bajó 2,3% interanual.",
+      "fuente": "AgroLatam (con Orlando J. Ferreres & Asociados), 29 de noviembre de 2026",
+      "url": "https://www.agrolatam.com/argentina/actualidad/el-agro-retrocedio-9-6-en-octubre-en-una-economia-que-no-logra-crecer/",
+      "vertical": "macro",
+      "pais": "AR",
+      "impacto": "bajo",
+      "score": 5.0
+    }
+  ]
+}
