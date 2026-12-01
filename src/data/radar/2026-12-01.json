@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-01",
+  "items": [
+    {
+      "titular": "La bodega de ICE vuelve a llenarse: el stock certificado de arábica sube 57,6% en dos semanas",
+      "resumen": "El stock certificado de arábica en ICE llegó a 293.883 sacas el 30/11, máximo de cuatro meses, desde el mínimo de 27 años de 186.414 sacas del 16/11; otras 269.464 sacas esperan clasificación. El marzo cerró en 268,20 ¢/lb (−2,67%) y en Minas Gerais la saca cayó hasta 4,2%.",
+      "fuente": "Notícias Agrícolas con datos de ICE vía Barchart, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432195-cafe-despenca-mais-de-800-pontos-em-ny-e-precos-caem-mais-de-4-no-brasil-nesta-2-feira.html",
+      "vertical": "cafe",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.8
+    },
+    {
+      "titular": "Perú exporta menos café verde y más barato: US$ 969 millones a septiembre (−2,9%)",
+      "resumen": "Entre enero y septiembre de 2026 el Perú exportó 138.224 t de café verde por US$ 969 M (−2% en volumen). Según la OIC, el grupo Otros Suaves bajó de 403,79 ¢/lb en octubre de 2025 a 334,99 en octubre de 2026 (−17%); Cajamarca concentra 49,7% del valor.",
+      "fuente": "Comex Perú vía Agraria.pe, 30 de noviembre de 2026",
+      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-verde-caen-2-9-en-valor-y-2-e-43560",
+      "vertical": "cafe",
+      "pais": "PE",
+      "impacto": "alto",
+      "score": 7.1
+    },
+    {
+      "titular": "El cacao pierde 5,95% en una rueda pese a que Costa de Marfil entrega la mitad que hace un año",
+      "resumen": "El marzo de Nueva York cerró el 30/11 en 5.172 US$/t (−327). Los puertos marfileños recibieron 53.748 t en la semana al 22/11 frente a 102.112 t un año antes, pero el stock de ICE tocó en noviembre 3.877.226 sacas, máximo de 2,5 años.",
+      "fuente": "Kalkine, 30 de noviembre de 2026",
+      "url": "https://kalkine.com/news/consumer/cocoa-reverses-sharply-lower-handing-hershey-nysehsy-and-mondelez-nasdaqmdlz-a-cost-break",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "Brasil importa la mayor cantidad de soja en 23 años, casi toda desde Paraguay",
+      "resumen": "Del 1 de enero al 20 de noviembre Brasil importó cerca de 1 Mt de soja, más que todo 2025 (970.000 t) y cerca del récord de 2003 (1,19 Mt), según la Secex. Paraguay, con su mayor cosecha histórica, aportó más de 900.000 t.",
+      "fuente": "Reuters vía Notícias Agrícolas, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432207-importacao-de-soja-pelo-brasil-em-2026-atinge-maior-patamar-em-23-anos-apontam-dados.html",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "La soja brasileña llegaría a China en marzo US$ 72 por tonelada más barata que la de EE.UU.",
+      "resumen": "StoneX estima que el costo CFR China de la soja embarcada en Paranaguá bajará de US$ 556/t en diciembre a US$ 499/t en marzo, con un arancel chino de ~13% para EE.UU. frente a 3% para Brasil. Al 12/11 EE.UU. tenía 32,89 Mt comprometidas de 2026/27 (+79,9%).",
+      "fuente": "StoneX vía Notícias Agrícolas, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432188-soja-brasileira-pode-chegar-a-china-us-72-t-mais-barata-que-a-americana-em-marco-aponta-stone-x.html",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "StoneX casi triplica el déficit mundial de azúcar: 2,4 millones de toneladas en 2026/27",
+      "resumen": "La tercera revisión del balance de StoneX lleva el déficit 2026/27 de 0,9 a 2,4 Mt por pérdidas en India, la Unión Europea y Centroamérica. El #11 de marzo cerró el 30/11 con −3 puntos (−0,16%).",
+      "fuente": "StoneX vía Notícias Agrícolas, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432176-oferta-mundial-de-acucar-encolhe-e-deficit-deve-chegar-a-2-4-milhoes-de-toneladas-estima-stone-x.html",
+      "vertical": "azucar",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "El Niño sigue escalando en la costa sudamericana: Niño 1+2 llega a +5,2 °C",
+      "resumen": "La actualización semanal del CPC/NOAA del 30/11 marca Niño 1+2 en +5,2 °C (+4,9 la semana previa), Niño 3 en +3,9 °C y Niño 3.4 en +2,4 °C. Mantiene más de 79% de probabilidad de un evento fuerte a muy fuerte hasta enero-marzo de 2027.",
+      "fuente": "NOAA/CPC, actualización semanal, 30 de noviembre de 2026",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+      "vertical": "clima",
+      "pais": "LATAM",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "Bolivia: el precio de origen explica 61,9% del costo del diésel",
+      "resumen": "Según el Ministerio de Hidrocarburos, de los Bs 18,86 por litro el precio de origen pesa Bs 11,67, el premio al proveedor Bs 1,96, el flete Bs 1,62 y los impuestos Bs 2,45. Los costos internacionales suman 82,8% (Bs 15,61) y los nacionales 17,2%.",
+      "fuente": "Ministerio de Hidrocarburos vía eju.tv, 30 de noviembre de 2026",
+      "url": "https://eju.tv/2026/11/el-precio-del-diesel-lo-definen-ocho-componentes-la-compra-internacional-el-premio-y-los-impuestos-suman-el-853-del-costo/",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.0
+    },
+    {
+      "titular": "El calor de El Niño adelanta el mango peruano: +125,8% en el arranque de campaña",
+      "resumen": "De la semana 35 a la 46 el Perú exportó 14.455 t de mango fresco frente a 6.401 t un año antes; EE.UU. tomó 7.777 t (+343%). La APEM atribuye el salto a las altas temperaturas y prevé que la campaña cierre con menos volumen que la anterior.",
+      "fuente": "APEM vía Agraria.pe, 30 de noviembre de 2026",
+      "url": "https://agraria.pe/noticias/exportaciones-de-mango-fresco-crecen-en-volumen-125-8-en-el--43561",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 5.4
+    },
+    {
+      "titular": "Fletes de granos en Brasil hasta 43% más caros que hace un año antes de la cosecha de soja",
+      "resumen": "El Boletín Logístico de noviembre de la Conab muestra la ruta Maracaju (MS)–Maringá (PR) de R$ 100 a R$ 143/t (+43%) y Campo Mourão–Paranaguá +39%, con precios de octubre de 2026. El oeste de Bahía registró bajas anuales.",
+      "fuente": "Conab vía Notícias Agrícolas, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/logistica/432172-fretes-agricolas-acumulam-altas-de-ate-43-em-rotas-monitoradas-pela-conab-antes-da-nova-safra-de-soja.html",
+      "vertical": "logistica",
+      "pais": "BR",
+      "impacto": "bajo",
+      "score": 5.1
+    },
+    {
+      "titular": "Australia sube 2 millones de toneladas su cosecha de trigo: 32 Mt",
+      "resumen": "Abares elevó la cosecha de trigo 2026 a 32 Mt por buen clima, 10% sobre el promedio de diez años, y proyecta récords de cebada (20,5 Mt) y canola (8,6 Mt). El trigo de Chicago cerró el 30/11 en 205,95 US$/t (−1,1%).",
+      "fuente": "Abares vía Reuters y Notícias Agrícolas, 30 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/trigo/432206-australia-eleva-previsao-de-safra-de-trigo-em-2-mi-t.html",
+      "vertical": "cereales",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 4.9
+    },
+    {
+      "titular": "El Brent cierra noviembre con −19%, su primera baja mensual desde junio",
+      "resumen": "El contrato de febrero, ahora la referencia, cerró el 30/11 en 90,44 US$/bbl (−0,40); el de enero venció en 95,66. Los productores de Medio Oriente sostuvieron sus exportaciones pese a los ataques a buques en Ormuz.",
+      "fuente": "Reuters vía Yahoo Finance, 30 de noviembre de 2026",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 4.9
+    }
+  ]
+}

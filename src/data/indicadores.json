@@ -1,19 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,66",
+      "valor": "12,61",
       "unidad": "US$/bu",
-      "cambio": 1.8,
+      "cambio": -0.4,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 27/11 de 465,27 US$/t según el Informe Diario SAGyP (= 12,6625 US$/bu); coincide con TradingEconomics (1.271,38 − 5,40 = 1.265,98 ¢). Rueda abreviada tras Acción de Gracias; máximo de un mes. Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "Chicago (ene-27): cierre del 30/11 de 463,34 US$/t según el Informe Diario SAGyP (= 12,6099 US$/bu); coincide con TradingEconomics (1.259,12 + 1,88 = 1.261,00 ¢). USDA anunció ventas por 1,026 Mt (540.000 t a China). Cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        12.63,
         12.535,
         12.4825,
         12.4525,
@@ -42,21 +41,21 @@
         12.2875,
         12.34,
         12.44,
-        12.6625
+        12.6625,
+        12.6099
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,76",
+      "valor": "2,68",
       "unidad": "US$/lb",
-      "cambio": 2.1,
+      "cambio": -2.7,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 27/11 de 275,55 ¢/lb según Notícias Agrícolas; TradingEconomics da 275,30 (277,04 − 1,74). Se usa el settle de Notícias Agrícolas. Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "ICE (mar-27): cierre del 30/11 de 268,20 ¢/lb (−735 pts, −2,67%) según Notícias Agrícolas; coincide con TradingEconomics (268,23 − 0,03). Stock certificado ICE en 293.883 sacas, máximo de cuatro meses. Cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        2.95,
         3.157,
         3.113,
         3.1615,
@@ -85,21 +84,21 @@
         2.6775,
         2.626,
         2.7,
-        2.7555
+        2.7555,
+        2.682
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "18,80",
+      "valor": "18,77",
       "unidad": "¢/lb",
-      "cambio": 2.5,
+      "cambio": -0.2,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 27/11 de 18,80 ¢/lb (+46 pts, +2,51% según Notícias Agrícolas); coincide con TradingEconomics (18,88 − 0,08). Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "ICE (mar-27): cierre del 30/11 con baja de 3 pts (−0,16%) según Notícias Agrícolas (18,80 − 0,03 = 18,77); TradingEconomics da 18,68. Se usa el settle de Notícias Agrícolas. Cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        21.13,
         20.57,
         20.52,
         20.45,
@@ -128,21 +127,21 @@
         17.61,
         17.66,
         18.34,
-        18.8
+        18.8,
+        18.77
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.493",
+      "valor": "5.172",
       "unidad": "US$/t",
-      "cambio": 1.1,
+      "cambio": -5.8,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY via TradingEconomics (contrato de referencia de TE): cierre del 27/11 despejado del cambio absoluto publicado el 30/11 (5.400,33 + 92,39 = 5.492,72); sin segunda fuente hoy. Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "ICE NY (mar-27): cierre del 30/11 de 5.172 US$/t (−327; −5,95% contra el settle del 27/11 de 5.499) según Kalkine; TradingEconomics da 5.193. Cambio contra la serie propia (5.493 el 27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        5831,
         5687,
         5801,
         5843,
@@ -171,21 +170,21 @@
         5299,
         5413,
         5434,
-        5493
+        5493,
+        5172
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,47",
+      "valor": "4,41",
       "unidad": "US$/bu",
-      "cambio": 1.6,
+      "cambio": -1.4,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 27/11 de 175,88 US$/t según el Informe Diario SAGyP (= 4,4675 US$/bu); coincide con TradingEconomics (447,10 − 0,36 = 446,74 ¢). Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "Chicago (dic-26): cierre del 30/11 de 173,42 US$/t según el Informe Diario SAGyP (= 4,4051 US$/bu); coincide con TradingEconomics (442,29 − 1,79 = 440,50 ¢). Cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        4.78,
         4.67,
         4.62,
         4.6325,
@@ -214,21 +213,21 @@
         4.3425,
         4.34,
         4.3975,
-        4.4675
+        4.4675,
+        4.4051
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,67",
+      "valor": "5,61",
       "unidad": "US$/bu",
-      "cambio": 0.2,
+      "cambio": -1.1,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 27/11 de 208,15 US$/t según el Informe Diario SAGyP (= 5,665 US$/bu); TradingEconomics da 566,98 ¢ (diferencia de 0,5 ¢). Se usa SAGyP. Cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "Chicago (dic-26): cierre del 30/11 de 205,95 US$/t según el Informe Diario SAGyP (= 5,605 US$/bu); coincide con TradingEconomics (563,53 − 3,03 = 560,50 ¢). Cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        6.7,
         6.5525,
         6.4325,
         6.28,
@@ -257,21 +256,21 @@
         5.77,
         5.6975,
         5.655,
-        5.665
+        5.665,
+        5.605
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "95,44",
+      "valor": "90,44",
       "unidad": "US$/bbl",
-      "cambio": -1.2,
+      "cambio": -0.4,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (ene-27): cierre del 27/11 de 95,44 US$/bbl (−1,13; −1,2%) según Reuters vía EnergyNow y MLQ; primera suba semanal de noviembre (+3%). El contrato de enero vence el 30/11: TradingEconomics ya muestra el de febrero (cierre previo 90,44). Cambio contra la serie propia",
-      "asOf": "2026-11-27",
+      "fuente": "ICE Brent (feb-27): cierre del 30/11 de 90,44 US$/bbl (−0,40) según Reuters; el contrato de enero venció ese día en 95,66 (+0,22). Desde hoy la serie sigue al contrato de febrero: el cambio publicado es el reportado por el mercado, no contra la serie propia (salto de contrato). Noviembre cerró con −19%",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        109.55,
         108.79,
         108.82,
         113.17,
@@ -300,21 +299,21 @@
         91.4,
         94.61,
         96.57,
-        95.44
+        95.44,
+        90.44
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "363,40",
+      "valor": "359,00",
       "unidad": "US$/t",
-      "cambio": 1.2,
+      "cambio": -1.2,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (27/11: 363,40; anterior 359,00). Cambio diario 359,00 → 363,40",
-      "asOf": "2026-11-27",
+      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (30/11: 359,00; anterior 363,40). Cambio diario 363,40 → 359,00",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        373.5,
         374.2,
         372.9,
         371.8,
@@ -343,21 +342,21 @@
         361.4,
         361.0,
         359.0,
-        363.4
+        363.4,
+        359.0
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "176,00",
+      "valor": "177,50",
       "unidad": "US$/t",
-      "cambio": -0.6,
+      "cambio": 0.9,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (27/11: 176,00; anterior 177,00). Cambio diario 177,00 → 176,00",
-      "asOf": "2026-11-27",
+      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (30/11: 177,50; anterior 176,00). Cambio diario 176,00 → 177,50",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        199.0,
         196.0,
         196.0,
         196.0,
@@ -386,7 +385,8 @@
         180.5,
         179.2,
         177.0,
-        176.0
+        176.0,
+        177.5
       ]
     },
     {
@@ -427,15 +427,14 @@
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.137",
+      "valor": "3.079",
       "unidad": "pts",
-      "cambio": -0.5,
+      "cambio": -1.8,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange via TradingEconomics (cierre 27/11: 3.137, −15 puntos, −0,48%)",
-      "asOf": "2026-11-27",
+      "fuente": "Baltic Exchange via TradingEconomics (cierre 30/11: 3.079, −58 puntos, −1,85%)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        2546,
         2593,
         2680,
         2693,
@@ -464,21 +463,21 @@
         3068,
         3107,
         3152,
-        3137
+        3137,
+        3079
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "104,01",
+      "valor": "104,39",
       "unidad": "pts",
-      "cambio": 0.3,
+      "cambio": 0.4,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: cierre previo publicado (Previous) de 104,01 el 30/11, correspondiente a la sesión del 27/11 (104,325 − 0,311 = 104,014); cambio contra la serie propia (25/11)",
-      "asOf": "2026-11-27",
+      "fuente": "TradingEconomics: cierre previo publicado (Previous) de 104,39 el 01/12, correspondiente a la sesión del 30/11; cambio contra la serie propia (27/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": [
-        102.55,
         101.98,
         101.7,
         101.78,
@@ -507,7 +506,8 @@
         104.32,
         103.81,
         103.67,
-        104.01
+        104.01,
+        104.39
       ]
     },
     {
@@ -517,8 +517,8 @@
       "unidad": "",
       "cambio": 0,
       "cambioLabel": "estado",
-      "fuente": "NOAA/CPC (actualización semanal del 23/11: Niño 3.4 +2,4 °C, Niño 3 +3,9 °C, Niño 1+2 +4,9 °C; El Niño Advisory; >79% Niño fuerte a muy fuerte hasta ene-mar 2027, según la discusión mensual del 12/11)",
-      "asOf": "2026-11-23",
+      "fuente": "NOAA/CPC (actualización semanal del 30/11: Niño 3.4 +2,4 °C, Niño 3 +3,9 °C, Niño 1+2 +5,2 °C; El Niño Advisory; >79% Niño fuerte a muy fuerte hasta ene-mar 2027, según la discusión mensual del 12/11)",
+      "asOf": "2026-11-30",
       "verificado": true,
       "serie": []
     }

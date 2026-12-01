@@ -6,7 +6,7 @@ tipo: cambio-regulatorio
 vertical: soya
 pais: LATAM
 score: 8.0
-destacado: true
+destacado: false
 lectura: "Para esta casa, la ley europea contra la deforestación ya no es un tema de cumplimiento: es una prima de precio que el mercado paga por origen. Argentina la cobra porque Europa le compra más de la mitad de su harina. Esa harina deja de estar disponible para otros compradores. En el mercado andino, donde Argentina es el segundo proveedor, el espacio queda para Bolivia y Paraguay. El que vende torta boliviana al Perú negocia el primer trimestre con un competidor ocupado en otro mercado."
 cifras:
   - label: "Prima de la harina argentina sobre la brasileña (FOB)"
