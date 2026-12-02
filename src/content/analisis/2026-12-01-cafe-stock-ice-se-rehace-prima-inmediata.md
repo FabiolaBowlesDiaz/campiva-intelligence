@@ -6,7 +6,7 @@ tipo: alerta-mercado
 vertical: cafe
 pais: GLOBAL
 score: 7.8
-destacado: true
+destacado: false
 lectura: "Para esta casa, el dato que faltaba llegó. El 24 de noviembre dijimos que el café en fila todavía no era stock. Hoy lo es: la bolsa tiene 57,6% más café entregable que hace dos semanas y casi otro tanto en espera. Lo que pierde valor ahora no es solo el precio: es la prima que el mercado pagaba por tener café ya. Para el exportador peruano, el premio por vender pronto se achica justo cuando su campaña ya vendió la mayor parte."
 cifras:
   - label: "Stock certificado de arábica en ICE"

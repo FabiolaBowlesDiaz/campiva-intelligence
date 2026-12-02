@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-02",
+  "items": [
+    {
+      "titular": "El etanol de Brasil se vende más rápido de lo que se fabrica: precios +9,5% en noviembre",
+      "resumen": "Según el Cepea, en noviembre el anhidro subió 9,53% y el hidratado 8,43% frente a octubre en São Paulo, con usinas fuera del spot por las lluvias. En octubre la venta de hidratado marcó récord de 2.195 millones de litros (+19%, ANP) y los stocks cerraron más de 15% abajo.",
+      "fuente": "Cepea vía Notícias Agrícolas, 1 de diciembre de 2026; ANP vía Reuters, 27 de noviembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432212-etanol-cepea-com-oferta-limitada-precos-de-anidro-e-hidratado-avancam-em-novembro.html",
+      "vertical": "biocombustibles",
+      "pais": "BR",
+      "impacto": "alto",
+      "score": 7.6
+    },
+    {
+      "titular": "Los derivados de soya de Bolivia superan US$ 1.000 millones a octubre",
+      "resumen": "Según el INE, los productos derivados de la soya sumaron US$ 1.020,1 M entre enero y octubre de 2026. Las exportaciones totales llegaron a US$ 11.733,4 M (+52,7%), impulsadas por plata, oro y zinc; el superávit comercial fue de US$ 2.319,9 M.",
+      "fuente": "INE vía Unitel / eju.tv, 1 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/exportaciones-superan-los-us-11-700-millones-entre-enero-y-octubre-impulsadas-por-plata-oro-y-zinc/",
+      "vertical": "soya",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "El Brent rebota 4,8% en un día tras perder un quinto de su valor en noviembre",
+      "resumen": "El Brent de febrero cerró el 1/12 en 94,79 US$/bbl (+4,35) por ataques a buques cerca de Ormuz, según el cierre previo de TradingEconomics; la SAGyP lo reporta +4,7%. La OPEP+ postergó a junio de 2027 la definición de cuotas para 2027.",
+      "fuente": "Bloomberg vía Transport Topics, 1 de diciembre de 2026; TradingEconomics; Informe Diario SAGyP",
+      "url": "https://www.ttnews.com/articles/oil-prices-surplus-warnings",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 6.6
+    },
+    {
+      "titular": "La carne bovina boliviana supera en diez meses el récord de todo 2025",
+      "resumen": "Con datos del INE, Bolivia exportó US$ 212,4 M de carne bovina entre enero y octubre de 2026, por encima de los US$ 203,1 M de todo 2025. Septiembre fue el mes más alto (US$ 34,7 M) y mayo el más bajo (US$ 8,6 M).",
+      "fuente": "INE vía eju.tv, 1 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/bolivia-rompe-record-en-exportacion-de-carne-con-us-2124-millones-a-octubre-de-2026/",
+      "vertical": "proteina-animal",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "El Centro-Sur de Brasil recupera la molienda: azúcar +112,5% en la 1.ª quincena de noviembre",
+      "resumen": "El Ministerio de Agricultura de Brasil reporta 32,67 Mt de caña molida en la primera quincena de noviembre (+66,4% interanual), 2,05 Mt de azúcar (+112,5%) y 1.600 millones de litros de etanol (+16,9%).",
+      "fuente": "Ministerio de Agricultura de Brasil vía Reuters / Notícias Agrícolas, 1 de diciembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432280-producao-de-acucar-do-centro-sul-mais-que-dobra-na-1a-quinzena-de-novembro-aponta-governo.html",
+      "vertical": "azucar",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "La Junta Nacional del Café prevé que el Perú cierre 2026 con 18,7% menos de divisas cafeteras",
+      "resumen": "La JNC estima exportaciones de café verde de US$ 1.505 M y 220.000 t en 2026 (−18,7% en valor y −11% en volumen frente a 2025), con producción de 255.000 a 260.000 t (−12,3%) por menores rendimientos bajo los 1.400 m s. n. m.",
+      "fuente": "Junta Nacional del Café vía Agraria.pe, 1 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
+      "vertical": "cafe",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.3
+    },
+    {
+      "titular": "China ya cubrió 88% de su compromiso de soja con EE.UU. y Chicago sube 1%",
+      "resumen": "La soja de enero cerró el 1/12 en 467,02 US$/t (12,71 US$/bu). China compró cerca de 1 Mt la semana pasada y suma casi 22 Mt de los 25 Mt comprometidos para 2026/27; el USDA informó otra venta de 198.000 t. En Matba la soja enero cerró en 360,90 US$/t.",
+      "fuente": "Informe Diario del Mercado de Granos, SAGyP, 1 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "India acelera la zafra y el azúcar cede 1,9% en Nueva York",
+      "resumen": "La ISMA informa 5,71 Mt de azúcar entre el 1/10 y el 30/11 (+39% frente a 4,11 Mt) con 437 usinas en operación. El #11 de marzo cerró el 1/12 en 18,42 ¢/lb (−35 pts, −1,87%); el blanco de Londres bajó 1,45%.",
+      "fuente": "ISMA vía Notícias Agrícolas, 1 de diciembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/sucroenergetico/432262-acucar-recua-em-nova-iorque-e-londres-com-avanco-da-producao-na-india.html",
+      "vertical": "azucar",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El arábica cae por segunda rueda y Vietnam retiene su robusta",
+      "resumen": "El arábica de marzo cerró el 1/12 en 263,45 ¢/lb (−1,77%) y el robusta de enero en 2.927 US$/t (−1,84%). En Vietnam el precio al productor cayó casi 17% en dos semanas y los cafeteros frenan ventas en plena cosecha.",
+      "fuente": "Notícias Agrícolas, 1 de diciembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/noticias/cafe/432284-cafe-bolsas-de-ny-e-londres-fecham-3-feira-com-baixas-intensas-e-pressionam-precos-no-br.html",
+      "vertical": "cafe",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 5.9
+    },
+    {
+      "titular": "El calor duplica la uva peruana de septiembre",
+      "resumen": "Según el INEI, la producción de uva del Perú llegó a 27.747 t en septiembre de 2026 (+121,2% interanual). Piura creció 448,6% y, con Lambayeque, Arequipa y La Libertad, concentró 93,6% del total; Ica cayó 36,8%.",
+      "fuente": "INEI vía Agraria.pe, 1 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/produccion-de-uva-aumento-121-2-en-septiembre-de-este-ano-43570",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 5.2
+    }
+  ]
+}
