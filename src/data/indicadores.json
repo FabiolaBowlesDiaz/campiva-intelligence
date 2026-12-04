@@ -1,20 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,71",
+      "valor": "12,62",
       "unidad": "US$/bu",
-      "cambio": 0.8,
+      "cambio": -0.9,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 01/12 de 467,02 US$/t según el Informe Diario SAGyP (= 12,7102 US$/bu); coincide con TradingEconomics (1.276,64 − 5,64 = 1.271,00 ¢). China compró cerca de 1 Mt de soja de EE.UU. la semana pasada (~22 Mt, 88% de los 25 Mt comprometidos para 2026/27) y el USDA informó otra venta de 198.000 t. Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "Chicago (ene-27): cierre del 03/12 de 463,71 US$/t según el Informe Diario SAGyP (= 12,6201 US$/bu; 02/12: 467,84 = 12,7325); coincide con TradingEconomics (1.250,83 + 11,17 = 1.262,00 ¢). La SAGyP atribuye la baja al dólar en alza por sexta rueda; el USDA confirmó ventas de 259.000 t a China y ventas netas de 1,43 Mt en la semana. Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        12.4825,
-        12.4525,
         12.53,
         12.565,
         12.4125,
@@ -42,22 +40,22 @@
         12.44,
         12.6625,
         12.6099,
-        12.7102
+        12.7102,
+        12.7325,
+        12.6201
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,63",
+      "valor": "2,72",
       "unidad": "US$/lb",
-      "cambio": -1.8,
+      "cambio": 2.0,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 01/12 de 263,45 ¢/lb (−1,77%) según Notícias Agrícolas; coincide con TradingEconomics (265,24 − 1,79 = 263,45). Robusta enero en Londres 2.927 US$/t (−1,84%). Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "ICE (mar-27): cierre del 03/12 de 271,80 ¢/lb (+5,20 pts) según Notícias Agrícolas (02/12: 266,60); coincide con TradingEconomics (269,58 + 2,22 = 271,80). Robusta enero en Londres 2.920 US$/t (−32). Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        3.113,
-        3.1615,
         3.1245,
         3.0745,
         3.0095,
@@ -85,22 +83,22 @@
         2.7,
         2.7555,
         2.682,
-        2.6345
+        2.6345,
+        2.666,
+        2.718
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "18,42",
+      "valor": "18,15",
       "unidad": "¢/lb",
-      "cambio": -1.9,
+      "cambio": 0.2,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 01/12 con baja de 35 pts (−1,87%) según Notícias Agrícolas (18,77 − 0,35 = 18,42); TradingEconomics da 18,30. Se usa el settle de Notícias Agrícolas. India produjo 5,71 Mt entre el 1/10 y el 30/11 (+39%, ISMA). Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "ICE (mar-27): cierre del 03/12 de 18,15 ¢/lb (+0,03) según Notícias Agrícolas (02/12: 18,12); coincide con TradingEconomics (17,77 + 0,38 = 18,15). El índice de azúcar de la FAO bajó 9,7% en noviembre (109,5 puntos). Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        20.52,
-        20.45,
         20.13,
         20.24,
         19.1,
@@ -128,22 +126,22 @@
         18.34,
         18.8,
         18.77,
-        18.42
+        18.42,
+        18.12,
+        18.15
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.216",
+      "valor": "5.365",
       "unidad": "US$/t",
-      "cambio": 0.9,
+      "cambio": -1.4,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY: cierre del 01/12 de 5.216 US$/t despejado de TradingEconomics (5.477,96 − 261,96), sin segunda fuente abierta en esta corrida. Cambio contra la serie propia (5.172 el 30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "ICE NY (mar-27): cierre del 03/12 de 5.365 US$/t (−78) según Notícias Agrícolas (02/12: 5.443); coincide con TradingEconomics (5.382 − 17 = 5.365). Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        5801,
-        5843,
         5582,
         5592,
         5490,
@@ -171,22 +169,22 @@
         5434,
         5493,
         5172,
-        5216
+        5216,
+        5443,
+        5365
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,46",
+      "valor": "4,50",
       "unidad": "US$/bu",
-      "cambio": 1.2,
+      "cambio": 0.2,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 01/12 de 175,58 US$/t según el Informe Diario SAGyP (= 4,4600 US$/bu); coincide con TradingEconomics (449,04 − 3,04 = 446,00 ¢). Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "Chicago (dic-26): cierre del 03/12 de 177,16 US$/t según el Informe Diario SAGyP (= 4,5001 US$/bu; 02/12: 176,76 = 4,4899); coincide con TradingEconomics (447,64 + 2,36 = 450,00 ¢). Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        4.62,
-        4.6325,
         4.605,
         4.56,
         4.55,
@@ -214,22 +212,22 @@
         4.3975,
         4.4675,
         4.4051,
-        4.46
+        4.46,
+        4.4899,
+        4.5001
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,65",
+      "valor": "5,62",
       "unidad": "US$/bu",
-      "cambio": 0.7,
+      "cambio": -0.5,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 01/12 de 207,42 US$/t según el Informe Diario SAGyP (= 5,6451 US$/bu); coincide con TradingEconomics (577,04 − 12,54 = 564,50 ¢). Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "fuente": "Chicago (dic-26): cierre del 03/12 de 206,32 US$/t según el Informe Diario SAGyP (= 5,6151 US$/bu; 02/12: 207,42 = 5,6450); coincide con TradingEconomics (561,53 − 0,03 = 561,50 ¢). SovEcon bajó la exportación rusa de trigo 2026/27 a 34,4 Mt. Cambio contra el cierre del 02/12",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        6.4325,
-        6.28,
         6.2475,
         6.25,
         6.16,
@@ -257,21 +255,22 @@
         5.655,
         5.665,
         5.605,
-        5.645
+        5.645,
+        5.645,
+        5.6151
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "94,79",
+      "valor": "92,94",
       "unidad": "US$/bbl",
-      "cambio": 4.8,
-      "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 01/12 de 94,79 US$/bbl despejado de TradingEconomics (95,34 − 0,55); +4,35 (+4,8%) contra 90,44 del 30/11. La SAGyP reporta el Brent +4,7% en la rueda; Bloomberg lo daba en 94,24 (+4,2%) al mediodía de Nueva York por ataques a buques cerca de Ormuz. Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "cambio": -2.0,
+      "cambioLabel": "2 ruedas",
+      "fuente": "ICE Brent (feb-27): cierre del 03/12 de 92,94 US$/bbl despejado de TradingEconomics (91,06 + 1,88 = 92,94; Previous 92,94). Sin cierre verificado del 02/12, por eso el cambio es contra el 01/12 (94,79), dos ruedas. WTI enero cerró en 84,36 (−2,63) el 03/12 según Brownfield",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        108.82,
         113.17,
         116.72,
         115.81,
@@ -300,22 +299,21 @@
         96.57,
         95.44,
         90.44,
-        94.79
+        94.79,
+        92.94
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "360,90",
+      "valor": "359,60",
       "unidad": "US$/t",
-      "cambio": 0.5,
+      "cambio": -0.1,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (01/12: 360,90; anterior 359,00). Cambio diario 359,00 → 360,90",
-      "asOf": "2026-12-01",
+      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (03/12: 359,60; anterior 360,00). Cambio diario 360,00 → 359,60",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        372.9,
-        371.8,
         370.0,
         366.5,
         365.0,
@@ -343,22 +341,22 @@
         359.0,
         363.4,
         359.0,
-        360.9
+        360.9,
+        360.0,
+        359.6
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "178,00",
+      "valor": "184,80",
       "unidad": "US$/t",
-      "cambio": 0.3,
+      "cambio": 3.6,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (01/12: 178,00; anterior 177,50). Cambio diario 177,50 → 178,00",
-      "asOf": "2026-12-01",
+      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (03/12: 184,80; anterior 178,30; +6,50 US$/t). Chicago dic subió solo 0,39 US$/t el mismo día. Cambio diario 178,30 → 184,80",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        196.0,
-        196.0,
         194.0,
         192.0,
         190.0,
@@ -386,18 +384,20 @@
         177.0,
         176.0,
         177.5,
-        178.0
+        178.0,
+        178.3,
+        184.8
       ]
     },
     {
       "id": "drewry-wci",
       "nombre": "Drewry WCI",
-      "valor": "4.032",
+      "valor": "4.308",
       "unidad": "US$/FEU",
-      "cambio": -3.4,
+      "cambio": 6.8,
       "cambioLabel": "semanal",
-      "fuente": "Drewry World Container Index (26/11: −3%; Shanghai–Nueva York 7.615 (−7%), Shanghai–Los Ángeles 6.437 (−8%) US$/FEU; Transpacífico ocho semanas en baja). Cambio contra la serie propia",
-      "asOf": "2026-11-26",
+      "fuente": "Drewry World Container Index (03/12: +7%, por Asia–Europa: Shanghai–Génova 5.577 (+16%) y Shanghai–Rotterdam 3.994 (+15%) US$/FEU; Drewry espera más subas en las próximas semanas). Cambio contra la serie propia (26/11)",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
         4530,
@@ -421,22 +421,21 @@
         4389,
         4305,
         4176,
-        4032
+        4032,
+        4308
       ]
     },
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.049",
+      "valor": "3.229",
       "unidad": "pts",
-      "cambio": -1.0,
+      "cambio": 2.8,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange via TradingEconomics (cierre 01/12: 3.049, −30 puntos, −0,97%)",
-      "asOf": "2026-12-01",
+      "fuente": "Baltic Exchange via TradingEconomics (cierre 03/12: 3.229, +89 puntos, +2,83%; 02/12: 3.140)",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        2680,
-        2693,
         2660,
         2628,
         2603,
@@ -464,21 +463,22 @@
         3152,
         3137,
         3079,
-        3049
+        3049,
+        3140,
+        3229
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "104,72",
+      "valor": "105,04",
       "unidad": "pts",
       "cambio": 0.3,
-      "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: 104,7711 con +0,0501 en la sesión del 02/12; cierre previo despejado 104,72 (sesión del 01/12). Cambio contra la serie propia (30/11)",
-      "asOf": "2026-12-01",
+      "cambioLabel": "2 ruedas",
+      "fuente": "TradingEconomics: 105,2775 en la sesión del 04/12, con cierre previo (Previous) 105,04 = sesión del 03/12. Sin cierre verificado del 02/12, por eso el cambio es contra el 01/12 (104,72), dos sesiones. La SAGyP reporta el dólar en alza por sexta rueda ante la expectativa de una suba de tasas de la Reserva Federal",
+      "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
-        101.7,
         101.78,
         101.61,
         101.81,
@@ -507,7 +507,8 @@
         103.67,
         104.01,
         104.39,
-        104.721
+        104.721,
+        105.04
       ]
     },
     {

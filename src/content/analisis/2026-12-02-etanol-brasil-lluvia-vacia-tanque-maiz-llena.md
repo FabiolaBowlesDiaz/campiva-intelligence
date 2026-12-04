@@ -6,7 +6,7 @@ tipo: analisis-ejecutivo
 vertical: biocombustibles
 pais: BR
 score: 7.6
-destacado: true
+destacado: false
 lectura: "Para esta casa, el etanol brasileño pasó de sobrar a faltar en tres meses, y no por el petróleo: por la lluvia en el cañaveral y por el consumidor en el surtidor. La caña vuelve a moler, pero el mercado ya aprendió que la oferta de etanol depende cada vez más del maíz. Para la región, eso significa que una parte creciente del maíz sudamericano compite con el tanque, y no solo con el pollo y el cerdo."
 cifras:
   - label: "Etanol en São Paulo, noviembre vs. octubre"
