@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-07",
+  "items": [
+    {
+      "titular": "La Fed decide el 9 de diciembre con el mercado casi seguro de otra suba",
+      "resumen": "La BCR recuerda que la Fed subió en septiembre a 3,75%-4,00% y que el mercado asigna más de 90% a una nueva suba en la reunión del 8-9 de diciembre; el BCE decidiría el 17/12. El índice dólar (DXY) cerró en 104,90 el 4/12, cerca de sus máximos desde marzo de 2025 según TradingEconomics.",
+      "fuente": "Bolsa de Comercio de Rosario, 4 de diciembre de 2026; TradingEconomics, 7 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/los-bancos",
+      "vertical": "macro",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.2
+    },
+    {
+      "titular": "La cosecha parte en dos el trigo argentino: el de calidad panadera cobra US$ 35/t más",
+      "resumen": "Según la BCR, el trigo en condición cámara bajó de US$ 205/t a 180/t entre comienzos de noviembre y el 1 de diciembre, mientras el de proteína 11% se sostuvo en ~215. Las ventas externas declaradas de noviembre (4,57 Mt) son récord de ocho campañas; Brasil podría importar 10,7 Mt (Safras & Mercado).",
+      "fuente": "Bolsa de Comercio de Rosario, 4 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/arranco-la",
+      "vertical": "cereales",
+      "pais": "AR",
+      "impacto": "alto",
+      "score": 7.1
+    },
+    {
+      "titular": "Perú compró 4,29 Mt de maíz amarillo duro a noviembre y lo pagó 4,5% más caro",
+      "resumen": "Las importaciones de enero a noviembre crecieron 2,5% en volumen y 7,2% en valor CIF (US$ 1.084,7 M), con un precio medio de US$ 253/t (264 en noviembre, 270 en octubre). Argentina explica el 97,4% por procedencia (Midagri con datos de Sunat).",
+      "fuente": "Agraria.pe con datos de Midagri y Sunat, 7 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/importacion-de-maiz-amarillo-duro-suma-4-29-millones-de-tone-43606",
+      "vertical": "nutricion-animal",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "Argentina llega a diciembre con más maíz sin vender que nunca",
+      "resumen": "La pizarra de Rosario operó a US$ 170/t, mínimo desde marzo, con 7,7 Mt de la 2025/26 aún por exportar y 12 Mt sin vender en el mercado interno (SAGyP). Brasil embarcó 7,92 Mt de maíz en noviembre (ANEC), su mayor volumen mensual desde septiembre de 2023.",
+      "fuente": "Bolsa de Comercio de Rosario, 4 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/arranco-la",
+      "vertical": "cereales",
+      "pais": "AR",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "El Pacífico frente a Perú sigue 5,8 °C más caliente de lo normal",
+      "resumen": "La actualización semanal del CPC (7/12) ubica la anomalía de Niño 1+2 en +5,8 °C, Niño 3 en +4,0 °C y Niño 3.4 en +2,4 °C. Se mantiene la probabilidad de más de 79% de un El Niño fuerte a muy fuerte hasta enero-marzo de 2027; la próxima discusión mensual es el 10/12.",
+      "fuente": "NOAA/CPC, 7 de diciembre de 2026",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+      "vertical": "clima",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "Las agroexportaciones peruanas caen 12% en octubre y quedan 0,9% abajo en el año",
+      "resumen": "La Sunat reporta US$ 11.075,8 M entre enero y octubre (−0,9%): los tradicionales caen 10,3% por el café (US$ 1.177,3 M, −10,6%) y los no tradicionales suben 0,5%, liderados por el arándano (US$ 1.992,3 M, +10,5%). Solo octubre: US$ 1.523,4 M (−12,0%).",
+      "fuente": "Agraria.pe con datos de Sunat, 7 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/agroexportaciones-peruanas-caen-0-9-en-valor-a-octubre-43604",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.9
+    },
+    {
+      "titular": "Bolivia importa 21% menos combustible y lo paga 7% más caro",
+      "resumen": "Según el IBCE, entre enero y septiembre Bolivia compró algo más de 1.644 millones de kg de carburantes (2.091 millones un año antes) por más de US$ 2.290 M (2.137 M en 2025). Los carburantes son el 28,2% de las importaciones totales del país (US$ 8.114 M).",
+      "fuente": "IBCE vía Los Tiempos (eju.tv), 6 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/importacion-de-combustibles-cada-ano-se-paga-mas-por-menos-volumenes-constata-el-ibce/",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 5.6
+    },
+    {
+      "titular": "China ya compró el 88% de la soja estadounidense pactada para 2026/27",
+      "resumen": "La BCR atribuye el máximo de siete semanas de la soja en Chicago a la demanda china, que deja solo 3 Mt pendientes de los 25 Mt anuales comprometidos; lo que pase después de ese cupo es la incertidumbre. La posición enero cerró en 12,58 US$/bu el 4/12 (−4 ¢; Brownfield).",
+      "fuente": "Bolsa de Comercio de Rosario, 4 de diciembre de 2026; Brownfield, 4 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/arranco-la",
+      "vertical": "soya",
+      "pais": "US",
+      "impacto": "medio",
+      "score": 5.5
+    },
+    {
+      "titular": "Perú habilita reprogramar créditos agrarios afectados por El Niño hasta abril de 2027",
+      "resumen": "El Decreto de Urgencia N.º 015-2026 permite reprogramar deudas y tomar créditos nuevos a hasta 36 meses con 12 de gracia en los departamentos en emergencia, con garantías de hasta 95% para el agro y hasta S/ 2.000 M en total.",
+      "fuente": "Agraria.pe, 7 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/productores-agrarios-podran-reprogramar-sus-creditos-y-acced-43608",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 4.3
+    }
+  ]
+}
