@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-08",
+  "items": [
+    {
+      "titular": "El hueco marfileño llegó antes: el cacao sube aunque la bodega de ICE esté en máximos",
+      "resumen": "Costa de Marfil entregó 53.748 t a puerto en la semana al 22/11 (102.112 t un año antes) y acumula −47% en la campaña (Bloomberg vía Barchart). Aun con existencias ICE en 3.955.994 sacos (04/12), el cacao NY de marzo cerró en 5.534 US$/t el 07/12, máximo de cinco semanas.",
+      "fuente": "Barchart con datos de Bloomberg, 23 de noviembre de 2026; TradingEconomics y Notícias Agrícolas, 7 de diciembre de 2026",
+      "url": "https://www.webull.com/news/15974379173703680",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.7
+    },
+    {
+      "titular": "El cacao cerró 2025/26 con 550.000 t de sobra y el colchón más grueso en años",
+      "resumen": "Según la ICCO, citada por Ecofin, la producción mundial 2025/26 subió 13,9% a 5,38 Mt y la molienda solo 2,7% a 4,78 Mt; las existencias de fin de campaña llegan a 1,77 Mt (+45,2%), 37% de la molienda anual. StoneX proyecta para 2026/27 un déficit de 64.000 t.",
+      "fuente": "Ecofin Agency con datos de la ICCO y StoneX, 4 de diciembre de 2026",
+      "url": "https://www.ecofinagency.com/news-agriculture/0412-61503-cocoa-surplus-jumps-22-fold-but-cote-d-ivoire-arrivals-point-to-supply-risks",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "La arábica sube y la robusta cae 4%: el café se parte por especie",
+      "resumen": "El 07/12 el arábica de marzo cerró en 269,40 ¢/lb (+1,45 pts) en Nueva York, mientras la robusta de enero cayó 118 US$ a 2.785 US$/t en Londres (−4,1%), con la cosecha de Vietnam en marcha. A precios del cierre, la arábica cuesta 2,13 veces la robusta (cálculo Campiva).",
+      "fuente": "Notícias Agrícolas (ICE Nueva York y Londres), 7 de diciembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/cotacoes/cafe",
+      "vertical": "cafe",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "Bolivia: la zafra cañera 2026 cerraría 15% abajo, en 14,5 millones de quintales",
+      "resumen": "La Federación de Cañeros de Santa Cruz estima 14,5 millones de quintales frente a 17 millones en 2025; cerca de 10% de la caña (unas 20.000 ha, ~2,5 millones de quintales) quedaría en campo. El sector lo atribuye al clima y al abastecimiento y costo del diésel; la producción cubriría la demanda interna de ~9 millones de quintales.",
+      "fuente": "Federación de Cañeros de Santa Cruz vía eju.tv, 7 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/la-zafra-canera-2026-registra-una-de-las-peores-producciones-de-los-ultimos-anos-segun-reporte-sectorial/",
+      "vertical": "azucar",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.3
+    },
+    {
+      "titular": "Bolivia: la semilla certificada solo cubre 9,5% de la demanda potencial de soya",
+      "resumen": "Asosemillas, con datos del Iniaf, informó que la cobertura de semilla certificada de soya bajó a 9,5% de la necesidad potencial, desde 16% mes y medio antes; los semilleristas aún tienen entre 20% y 40% en almacén. La falta de lluvias retrasa la siembra de verano.",
+      "fuente": "Asosemillas e Iniaf vía eju.tv, 8 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/semilleristas-solo-cubren-el-95-de-la-demanda-potencial-de-soya/",
+      "vertical": "soya",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "Perú: la producción de cacao creció 17% en septiembre, con Ucayali casi duplicándose",
+      "resumen": "El INEI reporta 13.301 t de cacao en septiembre de 2026 (+17% interanual) por buenas lluvias y humedad. Ucayali (+96,3%), San Martín (+3,5%) y Huánuco (+2,6%) concentran 64,3% del total; Piura subió 115,4%.",
+      "fuente": "INEI, Panorama Económico Departamental, vía Agraria.pe, 4 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/ucayali-san-martin-y-huanuco-concentraron-el-64-3-de-la-prod-43599",
+      "vertical": "cacao",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.9
+    },
+    {
+      "titular": "El dólar sube en la víspera de la Fed",
+      "resumen": "El índice dólar (DXY) cerró en 104,64 el 07/12 y opera en 104,87 el 08/12, cortando dos sesiones de baja antes de la decisión de tasas de la Reserva Federal del 09/12. Un dólar firme abarata en dólares las cosechas que se venden en otras monedas.",
+      "fuente": "TradingEconomics, 8 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/united-states/currency",
+      "vertical": "macro",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 5.8
+    },
+    {
+      "titular": "Perú venderá 12% menos espárrago fresco en 2026, pero cobra más por caja",
+      "resumen": "Hasta la semana 47 (22/11) Perú exportó 14,85 millones de cajas de espárrago fresco (−15,7%) por US$ 350,47 millones (+4,4%). Estados Unidos recibió 73,4% del volumen. El IPEH proyecta una caída anual de 12% en volumen por El Niño.",
+      "fuente": "Instituto Peruano del Espárrago y Hortalizas (IPEH) vía Agraria.pe, 4 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/exportaciones-peruanas-de-esparragos-frescos-caerian-12-en-v-43595",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 5.1
+    },
+    {
+      "titular": "Iquique mueve 6% más carga boliviana y supera su récord",
+      "resumen": "El puerto chileno de Iquique movilizó 2.987.835 t entre enero y octubre de 2026 (+4%), por encima del mismo período de 2025, su año récord. La carga hacia y desde Bolivia creció 6%, según la Empresa Portuaria Iquique.",
+      "fuente": "Empresa Portuaria Iquique vía eju.tv, 7 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/puerto-de-iquique-aumenta-6-la-carga-boliviana-y-supera-su-record/",
+      "vertical": "logistica",
+      "pais": "BO",
+      "impacto": "bajo",
+      "score": 4.9
+    }
+  ]
+}

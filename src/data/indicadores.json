@@ -1,19 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,58",
+      "valor": "12,55",
       "unidad": "US$/bu",
       "cambio": -0.3,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 04/12 de 12,58 US$/bu (−4 ¢) según Brownfield; coincide con TradingEconomics (1.249,53 + 8,47 = 1.258,00 ¢). La BCR (04/12) ubica a la soja en máximos de siete semanas por la demanda china, que ya cubrió el 88% de lo comprometido para 2026/27. Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "Chicago (ene-27): cierre del 07/12 de 12,54¾ US$/bu (−3¼ ¢) según Brownfield; coincide con TradingEconomics (1.254,17 + 0,58 = 1.254,75 ¢). Harina ene 353,40 US$/st (+3,30) y aceite ene 57,37 ¢/lb (−2,01) el mismo día. Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        12.565,
         12.4125,
         12.2925,
         12.245,
@@ -42,21 +41,21 @@
         12.7102,
         12.7325,
         12.6201,
-        12.58
+        12.58,
+        12.5475
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,68",
+      "valor": "2,69",
       "unidad": "US$/lb",
-      "cambio": -1.4,
+      "cambio": 0.5,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 04/12 de 267,95 ¢/lb (−3,85 pts) según Notícias Agrícolas (03/12: 271,80); coincide con TradingEconomics (264,42 + 3,53 = 267,95). Robusta enero en Londres 2.903 US$/t (−17). Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "ICE (mar-27): cierre del 07/12 de 269,40 ¢/lb (+1,45 pts) según Notícias Agrícolas (04/12: 267,95); coincide con TradingEconomics (265,37 + 4,03 = 269,40). Robusta enero en Londres cayó a 2.785 US$/t (−118; −4,1%) la misma rueda. Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        3.0745,
         3.0095,
         2.9375,
         2.8675,
@@ -85,21 +84,21 @@
         2.6345,
         2.666,
         2.718,
-        2.6795
+        2.6795,
+        2.694
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "18,08",
+      "valor": "17,62",
       "unidad": "¢/lb",
-      "cambio": -0.4,
+      "cambio": -2.5,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 04/12 de 18,08 ¢/lb (−0,07) según Notícias Agrícolas (03/12: 18,15); coincide con TradingEconomics (17,97 + 0,11 = 18,08). Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "ICE (mar-27): cierre del 07/12 de 17,62 ¢/lb (−0,46) según Notícias Agrícolas (04/12: 18,08); coincide con TradingEconomics (17,73 − 0,11 = 17,62). Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        20.24,
         19.1,
         19.2,
         19.34,
@@ -128,21 +127,21 @@
         18.42,
         18.12,
         18.15,
-        18.08
+        18.08,
+        17.62
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.470",
+      "valor": "5.534",
       "unidad": "US$/t",
-      "cambio": 2.0,
+      "cambio": 1.2,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY (mar-27): cierre del 04/12 de 5.470 US$/t (+105) según Notícias Agrícolas (03/12: 5.365); coincide con TradingEconomics (5.485,18 − 15,18 = 5.470). Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "ICE NY (mar-27): cierre del 07/12 de 5.534 US$/t (+64) según Notícias Agrícolas (04/12: 5.470); coincide con TradingEconomics (5.413,82 + 120,18 = 5.534), que lo ubica en máximo de cinco semanas. Curva en contango: dic-26 5.390, may-27 5.591. Existencias ICE en 3.955.994 sacos el 04/12, máximo de 2,5 años (TE). Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        5592,
         5490,
         5577,
         5456,
@@ -171,21 +170,21 @@
         5216,
         5443,
         5365,
-        5470
+        5470,
+        5534
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,45",
+      "valor": "4,43",
       "unidad": "US$/bu",
-      "cambio": -1.2,
+      "cambio": -0.3,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 04/12 de 4,4450 US$/bu (−5,50 ¢; −1,22%) según CME vía Notícias Agrícolas; coincide con TradingEconomics (444,03 + 0,47 = 444,50 ¢). Marzo cerró en 4,6025 (−4,75 ¢; Brownfield 4,60¼). El Informe Diario SAGyP del 04/12 no estaba publicado al momento de la corrida. Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "Chicago (dic-26): cierre del 07/12 de 4,4325 US$/bu (−1,25 ¢; −0,28%) según CME vía Notícias Agrícolas; coincide con TradingEconomics (442,46 + 0,79 = 443,25 ¢). Marzo cerró en 4,5825 (−2 ¢; Brownfield 4,58¼). El Informe Diario SAGyP seguía siendo el del 03/12. Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        4.56,
         4.55,
         4.4875,
         4.5175,
@@ -214,21 +213,21 @@
         4.46,
         4.4899,
         4.5001,
-        4.445
+        4.445,
+        4.4325
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,58",
+      "valor": "5,53",
       "unidad": "US$/bu",
-      "cambio": -0.7,
+      "cambio": -0.9,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 04/12 de 5,5750 US$/bu (−4,00 ¢) según CME vía Notícias Agrícolas; coincide con TradingEconomics (553,72 + 3,78 = 557,50 ¢). Marzo 5,8450 (−5 ¢; Brownfield 5,84½). La BCR (04/12) reporta DJVE argentinas de trigo récord en noviembre (4,57 Mt). Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "Chicago (dic-26): cierre del 07/12 de 5,5275 US$/bu (−4,75 ¢; −0,85%) según CME vía Notícias Agrícolas; coincide con TradingEconomics (548,80 + 3,95 = 552,75 ¢). Marzo 5,7975 (−4,75 ¢). Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        6.25,
         6.16,
         6.1025,
         5.99,
@@ -257,21 +256,21 @@
         5.645,
         5.645,
         5.6151,
-        5.575
+        5.575,
+        5.5275
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "91,63",
+      "valor": "89,89",
       "unidad": "US$/bbl",
-      "cambio": -1.4,
+      "cambio": -1.9,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 04/12 de 91,63 US$/bbl despejado de TradingEconomics (92,08 − 0,45 = 91,63; valor por despeje, sin lectura directa del settle). WTI enero cerró en 83,16 (−1,20) el 04/12 según Brownfield, en la misma dirección. Cambio contra el cierre del 03/12",
-      "asOf": "2026-12-04",
+      "fuente": "ICE Brent (feb-27): cierre del 07/12 de 89,89 US$/bbl despejado de TradingEconomics (90,671 − 0,78 = 89,89; valor por despeje, sin lectura directa del settle). WTI enero cerró en 81,33 (−1,82) el 07/12 según Brownfield, en la misma dirección. Cambio contra el cierre del 04/12",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        116.72,
         115.81,
         113.88,
         115.32,
@@ -300,7 +299,8 @@
         90.44,
         94.79,
         92.94,
-        91.63
+        91.63,
+        89.89
       ]
     },
     {
@@ -310,7 +310,7 @@
       "unidad": "US$/t",
       "cambio": -0.1,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (03/12: 359,60; anterior 360,00). Cambio diario 360,00 → 359,60 | Sin dato del 04/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 al momento de la corrida del 07/12",
+      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (03/12: 359,60; anterior 360,00). Cambio diario 360,00 → 359,60 | Sin dato del 04/12 ni del 07/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 (Last-Modified 04/12 08:47 GMT) al momento de la corrida del 08/12",
       "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
@@ -353,7 +353,7 @@
       "unidad": "US$/t",
       "cambio": 3.6,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (03/12: 184,80; anterior 178,30; +6,50 US$/t). Chicago dic subió solo 0,39 US$/t el mismo día. Cambio diario 178,30 → 184,80 | Sin dato del 04/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 al momento de la corrida del 07/12",
+      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (03/12: 184,80; anterior 178,30; +6,50 US$/t). Chicago dic subió solo 0,39 US$/t el mismo día. Cambio diario 178,30 → 184,80 | Sin dato del 04/12 ni del 07/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 (Last-Modified 04/12 08:47 GMT) al momento de la corrida del 08/12",
       "asOf": "2026-12-03",
       "verificado": true,
       "serie": [
@@ -471,15 +471,14 @@
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "104,90",
+      "valor": "104,64",
       "unidad": "pts",
-      "cambio": -0.1,
+      "cambio": -0.2,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: 104,68 en la sesión del 07/12, con cierre previo (Previous) 104,90 = sesión del 04/12. TE indica que el mercado asigna ~95% a una suba de 25 pb de la Reserva Federal en la reunión del 8-9/12; la BCR (04/12) da más de 90%. Cambio contra el cierre del 03/12 (105,04)",
-      "asOf": "2026-12-04",
+      "fuente": "TradingEconomics: 104,87 en la sesión del 08/12, con cierre previo (Previous) 104,64 = sesión del 07/12. La Reserva Federal anuncia su decisión de tasas el 09/12. Cambio contra el cierre del 04/12 (104,90)",
+      "asOf": "2026-12-07",
       "verificado": true,
       "serie": [
-        101.61,
         101.81,
         101.96,
         102.32,
@@ -508,7 +507,8 @@
         104.39,
         104.721,
         105.04,
-        104.9
+        104.9,
+        104.64
       ]
     },
     {

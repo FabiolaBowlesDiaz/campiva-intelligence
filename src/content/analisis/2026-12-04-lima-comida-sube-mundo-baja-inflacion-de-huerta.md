@@ -6,7 +6,7 @@ tipo: dato-estrategico
 vertical: macro
 pais: PE
 score: 7.5
-destacado: true
+destacado: false
 lectura: "Para esta casa, la inflación de noviembre en Lima fue de huerta y de mar, no de bolsa: lo que cotiza en mercados mundiales bajó o casi no se movió, y lo que depende de la cosecha y la pesca locales subió con fuerza. Con El Niño costero extraordinario hasta febrero de 2027, el riesgo de precio en la región está en lo perecible y lo local, no en el grano importado."
 cifras:
   - label: "Precios al consumidor de Lima, noviembre 2026"
