@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-09",
+  "items": [
+    {
+      "titular": "Hay capacidad para 11 Mt de SAF en 2027, pero el mundo producirá 3,2 Mt: el diésel renovable paga mejor",
+      "resumen": "La IATA (08/12) proyecta 3,2 Mt de combustible sostenible de aviación en 2027 (2,4 Mt en 2026), apenas 1% del jet fuel y 29% de la capacidad disponible. Cerca de 97% de la capacidad prevista a 2030 depende de HEFA y coprocesamiento, es decir, de aceites y grasas.",
+      "fuente": "IATA, comunicado N.° 57, 8 de diciembre de 2026",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-saf-production-grow-below-potential-in-2027/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.6
+    },
+    {
+      "titular": "La EIA ve el Brent en 85 dólares en 2027 aunque Ormuz siga estrecho",
+      "resumen": "El STEO del 08/12 estima que los inventarios mundiales suben más de 1,2 mb/d en el 4T26 pese a 3,2 mb/d de producción parada en Medio Oriente en noviembre. Prevé un Brent de ~95 US$/bbl en diciembre, por debajo de 90 en el 2T27 y 77 en el 4T27; las refinerías de EE.UU. corrieron al 96% en noviembre por el margen del diésel.",
+      "fuente": "EIA, Short-Term Energy Outlook, 8 de diciembre de 2026",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 6.8
+    },
+    {
+      "titular": "Perú: la agroexportación cae 0,9% a octubre y pierde peso frente a la minería",
+      "resumen": "Según la Sunat, las agroexportaciones sumaron US$ 11.075,8 millones en enero-octubre de 2026 (−0,9%) y solo octubre cayó 12,0%. Los tradicionales bajaron 10,3%, con el café en −10,6%; los no tradicionales marcaron récord (+0,5%) con el arándano en US$ 1.992,3 millones.",
+      "fuente": "Sunat vía Agraria.pe, 7 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/agroexportaciones-peruanas-caen-0-9-en-valor-a-octubre-43604",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 7.0
+    },
+    {
+      "titular": "Perú ya importó 4,29 Mt de maíz amarillo en 2026 y paga 4,5% más por tonelada",
+      "resumen": "Midagri, con datos de la Sunat, registra 4.288.509 t en enero-noviembre (+2,5%) por US$ 1.084,7 millones CIF (+7,2%). El precio promedio pasó de 242 a 253 US$/t y tocó 270 en octubre; Argentina explica el 97,4% de la procedencia.",
+      "fuente": "Midagri vía Agraria.pe, 7 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/importacion-de-maiz-amarillo-duro-suma-4-29-millones-de-tone-43606",
+      "vertical": "nutricion-animal",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "La OMI reconoce la huella del etanol de caña como combustible marino",
+      "resumen": "El comité ambiental de la OMI (MEPC 85) aprobó un factor de emisión por defecto de 21,2 gCO2eq/MJ para el bioetanol de caña, según Copersucar, que lo estima en ~80% menos que el combustible fósil marino. Santos ya hizo su primer abastecimiento de etanol a buques en julio.",
+      "fuente": "Ship & Bunker con declaración de Copersucar, 7 de diciembre de 2026",
+      "url": "https://shipandbunker.com/news/world/351839-imo-approves-emission-factor-for-bioethanol-produced-from-sugarcane-biomass",
+      "vertical": "energia",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "El flete seco sube 17,6% en un mes: el Baltic Dry llega a 3.357 puntos",
+      "resumen": "El índice Baltic Dry cerró en 3.357 puntos el 09/12 (+21) tras 3.336 el 08/12, con una suba de 17,6% en el último mes según TradingEconomics. Encarece el transporte de granos a granel en plena cosecha sudamericana de trigo y siembra de soja.",
+      "fuente": "Baltic Exchange vía TradingEconomics, 9 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/commodity/baltic",
+      "vertical": "logistica",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 5.7
+    },
+    {
+      "titular": "El aceite de soja sube 1,1% y el maíz cae 1,4% en Chicago",
+      "resumen": "El 08/12 el aceite de soja de enero cerró en 58,00 ¢/lb (+0,63) y la soja en 12,645 US$/bu (+9¾ ¢), mientras el maíz de diciembre bajó a 4,37 US$/bu (−6,25 ¢). El mercado espera el informe WASDE del USDA del jueves 10/12.",
+      "fuente": "CME vía Notícias Agrícolas y TradingEconomics, 8 de diciembre de 2026",
+      "url": "https://www.noticiasagricolas.com.br/cotacoes/soja",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 5.3
+    }
+  ]
+}

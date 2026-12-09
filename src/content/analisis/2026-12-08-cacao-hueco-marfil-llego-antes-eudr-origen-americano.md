@@ -6,7 +6,7 @@ tipo: alerta-mercado
 vertical: cacao
 pais: GLOBAL
 score: 7.7
-destacado: true
+destacado: false
 lectura: "Para esta casa, el mercado del cacao dejó de mirar solo la bodega. El 6 de noviembre escribimos que el recorte marfileño pesaría cuando las llegadas semanales bajaran de 75.000 toneladas; bajaron a menos de 54.000 a fines de noviembre, y el precio subió más de 10% aunque el inventario de ICE siguió creciendo. El stock todavía frena la suba, y la curva lo muestra: hoy se paga por guardar cacao. Para el origen americano, la ventana se abre en el primer semestre de 2027, justo cuando Europa empieza a pedir trazabilidad."
 cifras:
   - label: "Llegadas a puerto en Costa de Marfil, semana al 22/11"
