@@ -1,19 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,65",
+      "valor": "12,70",
       "unidad": "US$/bu",
-      "cambio": 0.8,
+      "cambio": 0.4,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 08/12 de 12,645 US$/bu (+9¾ ¢) despejado de TradingEconomics (1.272,71 − 8,21 = 1.264,50 ¢); coincide con CME vía Notícias Agrícolas (ene 1.273,50, +9,00 a las 10:44 del 09/12 → cierre previo 1.264,50). Aceite de soja ene 58,00 ¢/lb (+0,63) el 08/12 (CME vía Notícias Agrícolas). Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "Chicago (ene-27): cierre del 09/12 de 12,695 US$/bu (+5,00 ¢) según CME vía Notícias Agrícolas; coincide con TradingEconomics (1.276,94 − 7,44 = 1.269,50 ¢). El WASDE del 10/12 dejó sin cambio el stock final de EE.UU. 2026/27 en 300 M bu (exportación +20, molienda −20). Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        12.2925,
         12.245,
         12.1975,
         12.2225,
@@ -42,21 +41,21 @@
         12.6201,
         12.58,
         12.5475,
-        12.645
+        12.645,
+        12.695
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,70",
+      "valor": "2,75",
       "unidad": "US$/lb",
-      "cambio": 0.2,
+      "cambio": 1.9,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 08/12 de 269,95 ¢/lb (+0,55 pts) según Notícias Agrícolas; coincide con TradingEconomics (271,49 − 1,54 = 269,95). Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "ICE (mar-27): cierre del 09/12 de 275,00 ¢/lb (+5,05 pts) según Notícias Agrícolas; coincide con TradingEconomics (276,29 − 1,29 = 275,00). Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        2.9375,
         2.8675,
         2.8545,
         2.872,
@@ -85,21 +84,21 @@
         2.718,
         2.6795,
         2.694,
-        2.6995
+        2.6995,
+        2.75
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "17,58",
+      "valor": "17,70",
       "unidad": "¢/lb",
-      "cambio": -0.2,
+      "cambio": 0.7,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 08/12 de 17,58 ¢/lb (−0,04) según Notícias Agrícolas; coincide con TradingEconomics (17,84 − 0,26 = 17,58). Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "ICE (mar-27): cierre del 09/12 de 17,70 ¢/lb (+0,12) según Notícias Agrícolas; coincide con TradingEconomics (17,46 + 0,24 = 17,70). Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        19.2,
         19.34,
         19.47,
         19.36,
@@ -128,21 +127,21 @@
         18.15,
         18.08,
         17.62,
-        17.58
+        17.58,
+        17.7
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.441",
+      "valor": "5.401",
       "unidad": "US$/t",
-      "cambio": -1.7,
+      "cambio": -0.7,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY (mar-27): cierre del 08/12 de 5.441 US$/t (−93) según Notícias Agrícolas; coincide con TradingEconomics (5.389,81 + 51,19 = 5.441). Dic-26 5.387, may-27 5.496. Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "ICE NY (mar-27): cierre del 09/12 de 5.401 US$/t (−40) según Notícias Agrícolas; coincide con TradingEconomics (5.199,51 + 201,49 = 5.401). Dic-26 5.349, may-27 5.457. Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        5577,
         5456,
         5459.39,
         5453.0,
@@ -171,21 +170,21 @@
         5365,
         5470,
         5534,
-        5441
+        5441,
+        5401
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,37",
+      "valor": "4,39",
       "unidad": "US$/bu",
-      "cambio": -1.4,
+      "cambio": 0.5,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 08/12 de 4,37 US$/bu (−6,25 ¢; −1,41%) según CME vía Notícias Agrícolas; coincide con TradingEconomics (436,72 + 0,28 = 437,00 ¢). Marzo 4,535 (−4,75 ¢). Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "Chicago (dic-26): cierre del 09/12 de 4,3925 US$/bu (+2,25 ¢) según CME vía Notícias Agrícolas; coincide con TradingEconomics (433,60 + 5,65 = 439,25 ¢). Marzo 4,555. El WASDE del 10/12 subió el stock final de EE.UU. 2026/27 en 100 M bu, a 1.900 M bu, por menor exportación. Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        4.4875,
         4.5175,
         4.5125,
         4.4775,
@@ -214,21 +213,21 @@
         4.5001,
         4.445,
         4.4325,
-        4.37
+        4.37,
+        4.3925
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,53",
+      "valor": "5,40",
       "unidad": "US$/bu",
-      "cambio": 0.1,
+      "cambio": -2.5,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (dic-26): cierre del 08/12 de 5,5325 US$/bu (+0,50 ¢) según CME vía Notícias Agrícolas; coincide con TradingEconomics (548,04 + 5,21 = 553,25 ¢). Marzo 5,7975 (sin cambio). Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "Chicago (dic-26): cierre del 09/12 de 5,395 US$/bu (−13,75 ¢; −2,49%) según CME vía Notícias Agrícolas; coincide con TradingEconomics (541,69 − 2,19 = 539,50 ¢). Marzo 5,655 (−14,25 ¢). Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        6.1025,
         5.99,
         6.0375,
         6.035,
@@ -257,21 +256,21 @@
         5.6151,
         5.575,
         5.5275,
-        5.5325
+        5.5325,
+        5.395
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "90,75",
+      "valor": "89,70",
       "unidad": "US$/bbl",
-      "cambio": 1.0,
+      "cambio": -1.2,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 08/12 de 90,75 US$/bbl despejado de TradingEconomics (91,114 − 0,36 = 90,75; valor por despeje, sin lectura directa del settle). WTI 82,29 (TE, cierre previo). La EIA (STEO del 08/12) espera un Brent de ~95 US$/bbl promedio en diciembre y 85 US$/bbl en 2027. Cambio contra el cierre del 07/12",
-      "asOf": "2026-12-08",
+      "fuente": "ICE Brent (feb-27): cierre del 09/12 de 89,70 US$/bbl despejado de TradingEconomics (89,772 − 0,07 = 89,70; valor por despeje, sin lectura directa del settle). Heating oil 3,36 US$/gal el 10/12 (TE; −20% en un mes). Cambio contra el cierre del 08/12",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        113.88,
         115.32,
         110.8,
         113.43,
@@ -300,21 +299,21 @@
         92.94,
         91.63,
         89.89,
-        90.75
+        90.75,
+        89.7
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "359,60",
+      "valor": "357,20",
       "unidad": "US$/t",
-      "cambio": -0.1,
+      "cambio": -0.7,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (03/12: 359,60; anterior 360,00). Cambio diario 360,00 → 359,60 | Sin dato del 04/12, 07/12 ni 08/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 (Last-Modified 04/12 08:47 GMT) al momento de la corrida del 09/12",
-      "asOf": "2026-12-03",
+      "fuente": "Matba-Rofex pos. ENE2027 via Informe Diario SAGyP (09/12: 357,20; el informe no publica el cierre anterior). Cambio contra el último dato de la serie propia (03/12: 359,60). Sin dato del 04/12 al 08/12: el informe \"Actual\" no se actualizó esos días",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        370.0,
         366.5,
         365.0,
         364.8,
@@ -343,21 +342,21 @@
         359.0,
         360.9,
         360.0,
-        359.6
+        359.6,
+        357.2
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "184,80",
+      "valor": "186,00",
       "unidad": "US$/t",
-      "cambio": 3.6,
+      "cambio": 0.6,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (03/12: 184,80; anterior 178,30; +6,50 US$/t). Chicago dic subió solo 0,39 US$/t el mismo día. Cambio diario 178,30 → 184,80 | Sin dato del 04/12, 07/12 ni 08/12: el Informe Diario SAGyP \"Actual\" seguía siendo el del 03/12 (Last-Modified 04/12 08:47 GMT) al momento de la corrida del 09/12",
-      "asOf": "2026-12-03",
+      "fuente": "Matba-Rofex pos. DIC2026 via Informe Diario SAGyP (09/12: 186,00; ene-27 187,50; mar-27 185,50; el informe no publica el cierre anterior). Chicago dic 172,92 US$/t (+0,89) el mismo día. Cambio contra el último dato de la serie propia (03/12: 184,80)",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        194.0,
         192.0,
         190.0,
         190.0,
@@ -386,18 +385,19 @@
         177.5,
         178.0,
         178.3,
-        184.8
+        184.8,
+        186.0
       ]
     },
     {
       "id": "drewry-wci",
       "nombre": "Drewry WCI",
-      "valor": "4.308",
+      "valor": "4.358",
       "unidad": "US$/FEU",
-      "cambio": 6.8,
+      "cambio": 1.2,
       "cambioLabel": "semanal",
-      "fuente": "Drewry World Container Index (03/12: +7%, por Asia–Europa: Shanghai–Génova 5.577 (+16%) y Shanghai–Rotterdam 3.994 (+15%) US$/FEU; Drewry espera más subas en las próximas semanas). Cambio contra la serie propia (26/11)",
-      "asOf": "2026-12-03",
+      "fuente": "Drewry World Container Index (10/12: +1%, por Asia–Europa: Shanghai–Rotterdam 4.244 (+6%) y Shanghai–Génova 5.793 (+4%) US$/FEU; las navieras empujan subas FAK a mitad de diciembre antes de la renovación de contratos). Cambio contra la serie propia (03/12)",
+      "asOf": "2026-12-10",
       "verificado": true,
       "serie": [
         4530,
@@ -422,21 +422,21 @@
         4305,
         4176,
         4032,
-        4308
+        4308,
+        4358
       ]
     },
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.357",
+      "valor": "3.273",
       "unidad": "pts",
-      "cambio": 0.6,
+      "cambio": -2.5,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange vía TradingEconomics (09/12: 3.357, +21 puntos, +0,63%; 08/12: 3.336). +17,6% en el último mes según TE. Se agregan a la serie los cierres del 08/12 y del 09/12. Cambio diario 3.336 → 3.357",
-      "asOf": "2026-12-09",
+      "fuente": "Baltic Exchange vía TradingEconomics (10/12: 3.273, −84 puntos, −2,50%; 09/12: 3.357). +10,6% en el último mes según TE. Cambio diario 3.357 → 3.273",
+      "asOf": "2026-12-10",
       "verificado": true,
       "serie": [
-        2712,
         2714,
         2648,
         2590,
@@ -465,21 +465,21 @@
         3298,
         3295,
         3336,
-        3357
+        3357,
+        3273
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "104,74",
+      "valor": "104,65",
       "unidad": "pts",
-      "cambio": 0.1,
+      "cambio": -0.1,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: 104,60 en la sesión del 09/12, con cierre previo (Previous) 104,74 = sesión del 08/12. La Reserva Federal anuncia su decisión de tasas el 09/12, después de esta corrida. Cambio contra el cierre del 07/12 (104,64)",
-      "asOf": "2026-12-08",
+      "fuente": "TradingEconomics: cierre previo (Previous) 104,65 = sesión del 09/12, el día en que la Reserva Federal subió su tasa 25 pb y señaló dos subas más en 2027. El 10/12 el índice operaba en 105,46 (+0,8%), máximo desde marzo de 2025, tras el IPC de EE.UU. de noviembre (3,7% anual). Cambio contra el cierre del 08/12 (104,74)",
+      "asOf": "2026-12-09",
       "verificado": true,
       "serie": [
-        101.96,
         102.32,
         102.19,
         102.04,
@@ -508,7 +508,8 @@
         105.04,
         104.9,
         104.64,
-        104.74
+        104.74,
+        104.65
       ]
     },
     {
@@ -518,8 +519,8 @@
       "unidad": "",
       "cambio": 0,
       "cambioLabel": "estado",
-      "fuente": "NOAA/CPC (actualización semanal del 07/12: Niño 3.4 +2,4 °C, Niño 3 +4,0 °C, Niño 1+2 +5,8 °C, Niño 4 0,0 °C; El Niño Advisory; >79% Niño fuerte a muy fuerte hasta ene-mar 2027, según la discusión mensual del 12/11; la próxima es el 10/12)",
-      "asOf": "2026-12-07",
+      "fuente": "NOAA/CPC (discusión mensual del 10/12: El Niño Advisory; más de 81% de probabilidad de El Niño fuerte a muy fuerte hasta ene-mar 2027, con pico probable en uno o dos meses y debilitamiento en el otoño austral; en noviembre Niño 3.4 +2,3 °C, Niño 3 +3,6 °C, Niño 1+2 +5,0 °C)",
+      "asOf": "2026-12-10",
       "verificado": true,
       "serie": []
     }

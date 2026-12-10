@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-10",
+  "items": [
+    {
+      "titular": "Brasil ya exportó en 11 meses más pollo que en todo 2025, pero tres mercados le ponen condiciones",
+      "resumen": "La ABPA (07/12) registra 5,38 Mt exportadas en enero-noviembre (+11,8%) por US$ 10.510 millones (+18,9%), con China en 498.100 t. El 09/12 la UE no logró mayoría calificada para reabrir su mercado al pollo brasileño y el caso pasa a un Comité de Apelación en enero de 2027; México fijó un cupo libre de arancel de 122.000 t para 2027 y Arabia Saudita abrió una investigación antidumping el 01/12.",
+      "fuente": "ABPA (07/12) vía aviNews; Comisión Europea vía Metrópoles; Agrimídia, 9 de diciembre de 2026",
+      "url": "https://www.metropoles.com/mundo/ue-adia-votacao-sobre-retomada-de-importacoes-de-frango-e-mel-do-brasil",
+      "vertical": "proteina-animal",
+      "pais": "BR",
+      "impacto": "alto",
+      "score": 7.7
+    },
+    {
+      "titular": "El USDA le suma 100 M bu al stock de maíz de EE.UU. porque la exportación no arranca",
+      "resumen": "El WASDE del 10/12 recorta la exportación de maíz de EE.UU. 2026/27 en 100 M bu, a 3.175 M bu, y sube el stock final a 1.900 M bu, por encima de los 1.785 M bu que esperaba el mercado (DTN). Brasil pasa a ser el mayor exportador mundial de sorgo; la soya de EE.UU. queda en 300 M bu de stock final.",
+      "fuente": "USDA, WASDE N.° 678, 10 de diciembre de 2026",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+      "vertical": "cereales",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 6.9
+    },
+    {
+      "titular": "Brasil exporta 26,6% más carne vacuna en noviembre: China vuelve a comprar para el cupo de 2027",
+      "resumen": "La Abiec registra 292,8 mil t en noviembre (+26,6% contra octubre; −18% contra noviembre de 2025) por US$ 1.910 millones. China compró 140,1 mil t (47,9% del total) con embarques que llegarán desde enero de 2027, cuando abre el nuevo ciclo de la salvaguarda china.",
+      "fuente": "Abiec con datos de Secex vía Agrolink, 7 de diciembre de 2026",
+      "url": "https://www.agrolink.com.br/noticias/exportacoes-brasileiras-de-carne-bovina-crescem-26-6--em-relacao-a-outubro-e-somam-2-96-milhoes-de-toneladas-no-ano_522000.html",
+      "vertical": "proteina-animal",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "Bolivia: el diésel baja a Bs 17,83 por litro, el precio más bajo desde que se quitó la subvención",
+      "resumen": "La ANH fijó desde el 10/12 un precio de Bs 17,83 por litro (antes Bs 18,55; −3,9%), por debajo de los Bs 17,95 del 18 de septiembre. La entidad indica que el precio responde al mercado, según el Decreto Supremo 5716; el heating oil de Nueva York cayó 20% en un mes (TradingEconomics).",
+      "fuente": "ANH vía eju.tv, 10 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/agenda-informativa-nuevo-precio-del-diesel-de-bs-1783-rige-desde-este-jueves-maestros-salen-a-las-calles-y-diputados-se-prepara-para-debatir-el-pge-2027/",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "alto",
+      "score": 6.5
+    },
+    {
+      "titular": "El Niño llegaría a su pico en uno o dos meses y seguiría fuerte hasta marzo",
+      "resumen": "La discusión mensual del CPC (10/12) mantiene más de 81% de probabilidad de El Niño fuerte a muy fuerte hasta enero-marzo de 2027, con debilitamiento en el otoño austral. En noviembre, Niño 1+2 (frente a Perú) marcó +5,0 °C y Niño 3.4 +2,3 °C.",
+      "fuente": "NOAA/CPC, ENSO Diagnostic Discussion, 10 de diciembre de 2026",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "vertical": "clima",
+      "pais": "LATAM",
+      "impacto": "alto",
+      "score": 6.5
+    },
+    {
+      "titular": "Bolivia: el pollo sube en La Paz y Cochabamba antes de Navidad y baja un boliviano en Santa Cruz",
+      "resumen": "En el mercado Calatayud de Cochabamba el kilo se vende a Bs 23-24, contra Bs 16-18 antes de diciembre; en La Paz el pollo entero va de Bs 50 a Bs 80 según el peso. En el Abasto de Santa Cruz el kilo bajó a Bs 20-21 y la pechuga está en Bs 27.",
+      "fuente": "eju.tv (relevamiento en mercados), 10 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/a-como-se-cotiza-el-pollo-a-dos-semanas-de-nochebuena-en-el-eje-central/",
+      "vertical": "proteina-animal",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 5.6
+    },
+    {
+      "titular": "La Fed sube 25 pb y el dólar toca su máximo desde marzo de 2025",
+      "resumen": "La Reserva Federal subió su tasa 25 pb el 09/12 (a 4,25%) y señaló dos subas más en 2027. El 10/12 el DXY subió 0,8% a 105,46 tras un IPC de noviembre de 3,7% anual; un dólar firme suele pesar sobre los precios de las materias primas en dólares.",
+      "fuente": "TradingEconomics, 10 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/united-states/currency",
+      "vertical": "macro",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 5.8
+    },
+    {
+      "titular": "Perú ofrece cuatro puertos a la carga boliviana: Ilo, Matarani, Callao y Chancay",
+      "resumen": "Perú y la Administración de Servicios Portuarios de Bolivia firmaron un convenio para el Terminal Portuario de Ilo, con condiciones preferenciales y más plazo de almacenaje. Ambos países evaluarán los procedimientos de tránsito para bajar tiempos y costos.",
+      "fuente": "eju.tv, 10 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/peru-ofrece-sus-puertos-para-el-comercio-boliviano-y-propone-pasar-de-lo-firmado-a-lo-ejecutado/",
+      "vertical": "logistica",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 5.8
+    },
+    {
+      "titular": "Perú: la JNC propone renovar 100.000 ha de café hasta 2031",
+      "resumen": "La Junta Nacional del Café plantea al Midagri renovar 20.000 ha por año desde 2027, con agroforestería. Perú tiene 380.000 ha de café y 75% son plantaciones de 15 a 20 años; el plan necesita 250.000 kg de semilla.",
+      "fuente": "JNC vía Agraria.pe, 10 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/jnc-plantea-al-midagri-renovar-100-mil-hectareas-de-cafe-al--43611",
+      "vertical": "cafe",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.5
+    },
+    {
+      "titular": "El flete de contenedores sube 1% por Asia–Europa antes de la renovación de contratos",
+      "resumen": "El Drewry WCI subió 1% a 4.358 US$/FEU el 10/12. Shanghai–Rotterdam subió 6% a 4.244 y Shanghai–Génova 4% a 5.793 US$/FEU; las navieras empujan aumentos a mitad de diciembre.",
+      "fuente": "Drewry World Container Index, 10 de diciembre de 2026",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "vertical": "logistica",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 4.8
+    }
+  ]
+}

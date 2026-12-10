@@ -6,7 +6,7 @@ tipo: tendencia-estructural
 vertical: energia
 pais: GLOBAL
 score: 7.6
-destacado: true
+destacado: false
 lectura: "Para esta casa, el cuello de botella del SAF ya no es la falta de plantas sino la decisión de qué producir en ellas. Con el diésel todavía caro y los márgenes de destilados en niveles de guerra, la capacidad flexible se va al diésel renovable. Eso no le quita demanda al aceite de soya: le cambia el cliente. El SAF es la demanda de los próximos años; el diésel renovable es la de hoy."
 cifras:
   - label: "Producción mundial de SAF prevista para 2027"
