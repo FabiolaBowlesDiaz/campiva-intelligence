@@ -6,7 +6,7 @@ tipo: cambio-regulatorio
 vertical: proteina-animal
 pais: BR
 score: 7.7
-destacado: true
+destacado: false
 lectura: "Para esta casa, el récord de 2026 no se pone en duda: lo que cambia es el mapa de 2027. Tres mercados que suman cerca de 880.000 toneladas pasan a depender de un comité, un cupo y una investigación. Brasil no pierde demanda de un día para otro, pero sí margen de maniobra, y el pollo que no viaja termina compitiendo en casa y en los vecinos."
 cifras:
   - label: "Exportación de pollo de Brasil, enero-noviembre de 2026"

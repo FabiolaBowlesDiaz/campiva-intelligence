@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-11",
+  "items": [
+    {
+      "titular": "Argentina levanta su trigo a 25,8 Mt y Bolivia ya importa más harina que en todo 2025",
+      "resumen": "La BCR (10/12) sube la cosecha argentina de trigo 2026/27 de 24,5 a 25,8 Mt, la segunda mejor en 17 campañas, con rinde de 38,5 qq/ha y 58% cosechado. Bolivia importó 223.515 t de harina en enero-septiembre (+51,7%; INE) y Santa Cruz sembró 57.210 ha, la menor superficie en unos 30 años (Anapo).",
+      "fuente": "Bolsa de Comercio de Rosario, 10 de diciembre de 2026; INE y Anapo vía Abya Yala TV, 3 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/gea/estimaciones-nacionales-de-produccion/estimaciones",
+      "vertical": "cereales",
+      "pais": "BO",
+      "impacto": "alto",
+      "score": 7.7
+    },
+    {
+      "titular": "Técnicos de Buenos Aires ya descuentan hasta 12% del maíz por la sequía",
+      "resumen": "La BCR mantiene la soja argentina 2026/27 en 47,8 Mt (62% sembrado) y el maíz en 67,5 Mt (65% sembrado). Pero en el centro y este de Buenos Aires, técnicos consultados ya descuentan 1.500 kg/ha en maíz (10-12% del potencial) y 500 kg/ha en soja de primera (10%) por falta de lluvia.",
+      "fuente": "Bolsa de Comercio de Rosario (GEA), 10 de diciembre de 2026",
+      "url": "https://www.bcr.com.ar/es/mercados/gea/estimaciones-nacionales-de-produccion/estimaciones",
+      "vertical": "soya",
+      "pais": "AR",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "El Brent pierde casi 6% en una mañana y vuelve a su nivel más bajo desde agosto",
+      "resumen": "El Brent feb-27 cayó 5,9%, a 84,87 US$/bbl, a las 12:25 GMT del 11/12, tras cerrar en 90,18 el 10/12. Analistas citados por Reuters lo atribuyen a una menor percepción de riesgo de escalada en la guerra con Irán; el crudo acumula cerca de −7% en la semana.",
+      "fuente": "Reuters vía FinanceFeeds, 11 de diciembre de 2026; TradingEconomics",
+      "url": "https://financefeeds.com/oil-prices-today-netanyahu-ousted-iran-war-vote/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 6.4
+    },
+    {
+      "titular": "Perú: El Niño deja pérdidas de hasta 100% en arroz de Piura y Sullana",
+      "resumen": "CultiVida reporta campos de arroz próximos a cosecha con pérdidas de hasta 100% en zonas de Piura y Sullana, y afectaciones de 50% a 60% en áreas de arándano, mango y uva. Las empresas adelantan cosechas y reorganizan labores.",
+      "fuente": "CultiVida vía Agraria.pe, 11 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/el-nino-genera-perdidas-de-hasta-el-100-en-cultivos-de-arroz-43623",
+      "vertical": "cereales",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El azúcar bajó 10% en noviembre y la India podría necesitar importar más",
+      "resumen": "La ISO (informe de noviembre, 10/12) registra un promedio de 17,7 ¢/lb para el azúcar crudo, −10% contra octubre, por la depreciación del real y la salida de fondos. Con la primera estimación de la ISMA en 26,5 Mt para 2026/27, la India necesitaría más importaciones que las permitidas; la AISTA pidió 3 Mt adicionales.",
+      "fuente": "ISO, informe de mercado de noviembre (10/12), vía ChiniMandi, 11 de diciembre de 2026",
+      "url": "https://www.chinimandi.com/raw-sugar-prices-fall-10-in-november-on-weak-brazilian-real-india-output-estimate-lends-support-iso/",
+      "vertical": "azucar",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.0
+    },
+    {
+      "titular": "Perú: la balanza agropecuaria sigue en positivo, pero 11,8% más chica",
+      "resumen": "Entre enero y octubre de 2026 Perú exportó US$ 11.525 millones de productos agropecuarios e importó US$ 6.177 millones; el saldo de US$ 5.348 millones cae 11,8%. Las frutas crecen (+12,8% en comercio total) y el arroz cae a US$ 60 millones (−31,1%).",
+      "fuente": "Mincetur, Reporte Mensual de Comercio de octubre, vía Agraria.pe, 11 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/balanza-comercial-agropecuaria-de-peru-es-positiva-a-octubre-43620",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.8
+    },
+    {
+      "titular": "Bolivia: heladas, sequía y granizo ya afectan 2.450 ha de quinua en Potosí",
+      "resumen": "La Gobernación de Potosí reporta 4.638,5 ha de cultivos afectados en el nuevo calendario agrícola, de las cuales 2.450,5 son de quinua, además de haba, papa, maíz y 250 ha de trigo. Hay 4.994 familias damnificadas en 334 comunidades.",
+      "fuente": "Unidad de Gestión de Riesgos de la Gobernación de Potosí vía El Potosí y eju.tv, 11 de diciembre de 2026",
+      "url": "https://eju.tv/2026/12/sube-a-mas-de-4-600-las-hectareas-afectadas-por-desastres-naturales/",
+      "vertical": "granos-andinos",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 5.4
+    }
+  ]
+}
