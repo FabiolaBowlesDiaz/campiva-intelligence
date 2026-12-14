@@ -6,7 +6,7 @@ tipo: dato-estrategico
 vertical: cereales
 pais: BO
 score: 7.7
-destacado: true
+destacado: false
 lectura: "Para esta casa, la noticia no es solo que Argentina tiene mucho trigo: es que lo tiene barato justo cuando Bolivia depende más que nunca de él. Con Chicago en mínimos de nueve meses y una cosecha argentina que avanza, el precio de importación de los próximos meses favorece al molino y al panificador, y le pone un techo al precio que puede esperar el productor boliviano para la campaña de invierno de 2027."
 cifras:
   - label: "Cosecha de trigo de Argentina 2026/27 (BCR)"

@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-14",
+  "items": [
+    {
+      "titular": "La soya de verano de Bolivia va al 27% cuando debía ir al 60%",
+      "resumen": "Anapo (11/12) informa un avance de siembra de soya de 27% contra el 60% esperado a esa fecha, por falta de humedad en el suelo; maíz 55% y sorgo 28%. El gremio mantiene su meta (1,35 M ha estimadas en octubre) si llegan las lluvias.",
+      "fuente": "Anapo, vía La Razón, 11 de diciembre de 2026",
+      "url": "https://larazon.bo/economia-y-empresa/2026/12/11/anapo-reporta-retraso-en-siembra-de-soya-avance-llega-al-27-frente-al-60-previsto/",
+      "vertical": "soya",
+      "pais": "BO",
+      "impacto": "alto",
+      "score": 7.8
+    },
+    {
+      "titular": "Argentina termina de sembrar 3,1 M ha de girasol y la soja pasa el 61%",
+      "resumen": "La Bolsa de Cereales da por cerrada la siembra de girasol 2026/27 en 3,1 M ha; en Chaco empezó la cosecha con 18-25 qq/ha. Tras las lluvias, la soja avanzó 12,6 puntos en la semana, al 61,2% de 17 M ha, con 96,3% del área en condición hídrica adecuada u óptima.",
+      "fuente": "Bolsa de Cereales de Buenos Aires, vía El Litoral, 11 de diciembre de 2026",
+      "url": "https://www.ellitoral.com/campolitoral/girasol-trigo-cosecha-cebada-siembra-lapampa-santafe-bolsadecereales-chaco-soja-maiz-buenosaires_0_usnEvvAuSO.html",
+      "vertical": "soya",
+      "pais": "AR",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "El USDA deja quieta la soja de Brasil y le baja el girasol al mundo",
+      "resumen": "WASDE de diciembre (10/12): Brasil sin cambios en 186 Mt y exportación de 118 Mt; Paraguay sube de 11,1 a 11,5 Mt. EE.UU. exporta 20 M bu más (1.740 M) y muele 20 M bu menos; stock final igual en 300 M bu. El girasol mundial baja 0,9 Mt, a 62,3 Mt, por Argentina y Rusia.",
+      "fuente": "USDA, WASDE 678, 10 de diciembre de 2026",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.7
+    },
+    {
+      "titular": "El USDA le quita 100 M bu a la exportación de maíz de EE.UU. y el stock sube",
+      "resumen": "El WASDE del 10/12 baja la exportación de maíz 2026/27 de 3.275 a 3.175 M bu por envíos lentos y el stock final sube de 1.758 a 1.858 M bu. El 11/12 el maíz marzo de Chicago tocó su menor nivel desde el 30/06 (174,79 US$/t, SAGyP).",
+      "fuente": "USDA, WASDE 678, 10 de diciembre de 2026; SAGyP, Informe Diario, 11 de diciembre de 2026",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+      "vertical": "cereales",
+      "pais": "US",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "Brasil ya sembró 92% de su soja; el norte espera lluvia y el sur tiene de más",
+      "resumen": "La Conab registra 92% del área de soja sembrada al 07/12. Mato Grosso, Goiás y Minas tienen lluvias favorables y áreas en llenado de grano; en Bahía, Piauí y Maranhão la falta de lluvia frena la siembra, y en Santa Catarina y Paraná pesa el exceso de humedad.",
+      "fuente": "Conab, vía Revista Cultivar, 9 de diciembre de 2026",
+      "url": "https://revistacultivar.com.br/noticias/semeadura-da-soja-alcanca-92-da-area-prevista-no-brasil",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "La agroindustria peruana vende 0,5% más con 2,4% menos de fruta",
+      "resumen": "ADEX: exportación agroindustrial ene-oct de US$ 9.826,8 M (+0,5%) con 3,995 Mt (−2,4%). Arándano US$ 1.992,3 M (+10,4% en valor, −3,7% en volumen). El gremio prevé caídas de producción de 20% en arándano, 20-30% en uva y 70% en mango por El Niño.",
+      "fuente": "ADEX, vía Infobae, 13 de diciembre de 2026",
+      "url": "https://www.infobae.com/peru/2026/12/13/comienza-el-golpe-agroexportaciones-se-estancan-y-crecen-apenas-05-ante-menores-despachos-por-el-nino/",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "alto",
+      "score": 6.5
+    },
+    {
+      "titular": "El Niño sigue en +2,5 °C y un frente frío trae lluvias muy fuertes a Santa Cruz",
+      "resumen": "NOAA/CPC (14/12) mantiene el El Niño Advisory: Niño 3.4 en +2,5 °C y Niño 1+2 en +5,8 °C. En Santa Cruz, el agrometeorólogo Luis Alberto Alpire prevé un frente frío con lluvias muy fuertes desde la noche del 14/12 y riesgo de crecidas en los ríos Piraí, Grande, Yapacaní e Ichilo.",
+      "fuente": "NOAA/CPC, 14 de diciembre de 2026; El Mundo, 14 de diciembre de 2026",
+      "url": "https://elmundo.com.bo/preven-ingreso-de-un-sur-con-lluvias-intensas-en-santa-cruz-esta-semana/",
+      "vertical": "clima",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.3
+    },
+    {
+      "titular": "Macro de la semana: el Brent pierde 7,5% y el dólar se mantiene firme",
+      "resumen": "El Brent feb-27 cerró el 11/12 en 84,77 US$/bbl, contra 91,63 el 04/12 (−7,5%). El índice dólar (DXY) terminó en 105,51 (+0,6% en la semana) y el 14/12 operaba en 105,83. Según la SAGyP, la caída del petróleo arrastró al aceite de soja el 11/12.",
+      "fuente": "TradingEconomics, 14 de diciembre de 2026; cálculo Campiva",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+      "vertical": "macro",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.0
+    }
+  ]
+}
