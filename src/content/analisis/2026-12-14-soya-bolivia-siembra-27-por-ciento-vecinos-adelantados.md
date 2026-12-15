@@ -6,7 +6,7 @@ tipo: alerta-mercado
 vertical: soya
 pais: BO
 score: 7.8
-destacado: true
+destacado: false
 lectura: "Para esta casa, el dato no es una pérdida de cosecha: es un cambio de calendario. Cada semana que la soya cruceña tarda en entrar al suelo es una semana más tarde en que llega al mercado, y la cosecha de Brasil y Argentina no espera. La lluvia que se anuncia para el martes 15 de diciembre es el primer dato que dirá cuánto de ese retraso se recupera."
 cifras:
   - label: "Avance de siembra de soya de verano en Bolivia"

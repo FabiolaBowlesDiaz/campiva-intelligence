@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-15",
+  "items": [
+    {
+      "titular": "El Niño costero sin precedentes se queda en el Perú hasta marzo de 2027",
+      "resumen": "El ENFEN (Comunicado 22-2026, 14/12) extiende la magnitud extraordinaria de El Niño costero de febrero a marzo de 2027; pasaría a fuerte en abril-mayo y terminaría entre julio y agosto. Prevé lluvias récord en la costa norte, ríos muy crecidos hasta marzo y caudales muy bajos en la vertiente del Titicaca.",
+      "fuente": "ENFEN, Comunicado Oficial N.° 22-2026, 14 de diciembre de 2026",
+      "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/",
+      "vertical": "clima",
+      "pais": "PE",
+      "impacto": "alto",
+      "score": 7.7
+    },
+    {
+      "titular": "La agroexportación peruana se frena: +0,5% en valor y menos volumen hasta octubre",
+      "resumen": "ADEX (13/12): envíos agroindustriales ene-oct US$ 9.826 M (+0,5%, contra +17,6% en 2025), con volumen −2,4%. El gremio prevé caídas de producción de 70% en mango (campaña oct-abr), 20% en arándano y 20-30% en uva por El Niño.",
+      "fuente": "ADEX, vía Forbes Perú (EFE), 13 de diciembre de 2026",
+      "url": "https://forbes.pe/economia-y-finanzas/2026-12-13/exportaciones-ya-se-han-desacelerado-por-el-nino-advierte-adex",
+      "vertical": "clima",
+      "pais": "PE",
+      "impacto": "alto",
+      "score": 7.4
+    },
+    {
+      "titular": "La harina de pescado se estaciona en US$ 3.290 y sigue 77% sobre hace un año",
+      "resumen": "El BCRP registra la harina de pescado en Hamburgo en 3.290 US$/t promedio de noviembre de 2026, contra 1.859 en noviembre de 2025 (+77,0%, cálculo Campiva). El precio está plano desde septiembre (3.300 y 3.298).",
+      "fuente": "BCRP, serie PN01649XM, consultada el 15 de diciembre de 2026",
+      "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01649XM/html",
+      "vertical": "nutricion-animal",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "Brasil exporta 22% más café en noviembre y cobra 2,6% menos",
+      "resumen": "Cecafé (09/12): 4,430 M sacas en noviembre (+22,3%) por US$ 1.513 M (−2,6%). Estados Unidos compró 807.300 sacas (+142%) tras el retiro del arancel adicional. Enero-noviembre: 39 M sacas (+5,6%).",
+      "fuente": "Cecafé, 9 de diciembre de 2026",
+      "url": "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/",
+      "vertical": "cafe",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.7
+    },
+    {
+      "titular": "Costa de Marfil no llegaría a 1 Mt de cacao en su cosecha principal",
+      "resumen": "Según exportadores citados por Reuters (09/12), en noviembre llegaron 215.000 t a Abiyán y San Pedro (414.000 un año antes) y diciembre daría 250.000-300.000 t. El precio pagado en fábrica sube a ~1.500 CFA/kg contra 1.300 oficiales; crece el riesgo de incumplir contratos.",
+      "fuente": "Reuters, vía CNBC Africa, 9 de diciembre de 2026",
+      "url": "https://www.cnbcafrica.com/2026/ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "Santa Cruz cierra 2026 con casi 7 Mt de granos, 23% más con 6% más de superficie",
+      "resumen": "Anapo (14/12): 6.964.543 t entre verano e invierno (+23%); soya 3,70 Mt (+13%), sorgo 2,24 Mt (+48%), girasol 272.235 t (+44%), trigo 134.515 t (+45%). Exportaciones del sector US$ 1.141 M a octubre (+21%).",
+      "fuente": "Anapo, vía Visión 360, 14 de diciembre de 2026",
+      "url": "https://www.vision360.bo/noticias/2026/12/14/81730-agro-cruceno-reporta-produccion-record-de-casi-7-millones-de-toneladas-de-granos-en-2026-pese-a-la-escasez-de-diesel",
+      "vertical": "soya",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "La soja de Chicago suma dos bajas con Brasil casi sembrado y el G20 por delante",
+      "resumen": "Soja enero cerró el 14/12 en 460,77 US$/t (−3,77). La SAGyP lo atribuye al clima benigno en Brasil (siembra 96% según una consultora privada) y al dólar firme; el mercado espera novedades de la cumbre del G20 en Miami. Matba enero: 348,80 US$/t (−4,00).",
+      "fuente": "SAGyP, Informe Diario del Mercado de Granos, 14 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "El trigo de Chicago toca mínimo de contrato pese a una compra saudita mayor a la pedida",
+      "resumen": "Trigo marzo cerró el 14/12 en 204,48 US$/t (−1,38) y tocó mínimo de contrato. Arabia Saudita compró 795.000 t (buscaba 595.000), pero según la SAGyP ese interés favorece más a Europa y Australia. El dólar opera cerca de su máximo en 21 meses.",
+      "fuente": "SAGyP, Informe Diario del Mercado de Granos, 14 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "cereales",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 6.0
+    }
+  ]
+}
