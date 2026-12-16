@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-16",
+  "items": [
+    {
+      "titular": "Brasil muele un récord de soya y exportará 16% menos aceite en 2027",
+      "resumen": "La Conab (15/12) sube la molienda de 2027 a 65,3 Mt (+4,8%) y baja la exportación de grano de 117,97 a 114,89 Mt por la competencia de EE.UU. El aceite exportado cae de 2,15 a 1,8 Mt (−16,3%) porque el consumo interno sube a 11,35 Mt.",
+      "fuente": "Conab, 3.er levantamiento de la cosecha 2026/27, 15 de diciembre de 2026",
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/e-book_boletim-de-safras-3o-levantamento_2026.pdf",
+      "vertical": "soya",
+      "pais": "BR",
+      "impacto": "alto",
+      "score": 7.6
+    },
+    {
+      "titular": "El etanol empuja el consumo de maíz de Brasil a 104,8 millones de toneladas",
+      "resumen": "La Conab (15/12) proyecta un consumo interno de maíz de 104,8 Mt en 2026/27 (+6,6%), impulsado por la industria de etanol, con exportación de 43 Mt (+5,1%) y stock final de 20,5 Mt. Cosecha total estimada en 147,6 Mt.",
+      "fuente": "Conab, 3.er levantamiento de la cosecha 2026/27, 15 de diciembre de 2026",
+      "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
+      "vertical": "biocombustibles",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 7.1
+    },
+    {
+      "titular": "La Cámara de EE.UU. aprueba la ley agrícola con E15 todo el año; falta el Senado",
+      "resumen": "La Cámara de Representantes aprobó el 11/12, por 376 votos contra 43, la ley agrícola que autoriza la venta de gasolina con 15% de etanol durante todo el año. El texto debe pasar por el Senado antes de llegar al presidente.",
+      "fuente": "DTN, 11 de diciembre de 2026",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/11/house-passes-farm-bill-deal-senate",
+      "vertical": "biocombustibles",
+      "pais": "US",
+      "impacto": "medio",
+      "score": 7.1
+    },
+    {
+      "titular": "La IEA recorta la oferta de petróleo de 2027 pero mantiene el superávit",
+      "resumen": "El informe de diciembre de la IEA (11/12) baja la oferta mundial de 2027 en 1,3 mb/d, a 106,9 mb/d, y prevé que la demanda de 2026 caiga 2,7 mb/d. Diésel y gasóleo seguirían ajustados hasta 2027 por la reposición de inventarios.",
+      "fuente": "IEA, Oil Market Report de diciembre, vía Oil & Gas Journal, 11 de diciembre de 2026",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 7.0
+    },
+    {
+      "titular": "El Brent cierra en su nivel más bajo desde agosto y arrastra al aceite de soya",
+      "resumen": "El Brent de febrero cayó 1,90% a 83,17 US$/bbl el 15/12, su cierre más bajo desde comienzos de agosto. En Chicago, el aceite de soya de enero bajó de 1.227,30 a 1.198,64 US$/t (−2,3%; −15,1% desde el 13/11, cálculo Campiva).",
+      "fuente": "La Razón (AFP) y SAGyP, Informe Diario del Mercado de Granos, 15 de diciembre de 2026",
+      "url": "https://larazon.bo/mundo/2026/12/15/el-precio-del-petroleo-baja-ante-oferta-excedentaria/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "El agro peruano suma US$ 11.489 millones a octubre; el alcohol etílico crece 81%",
+      "resumen": "Midagri (15/12): agroexportación ene-oct de US$ 11.489 M; la no tradicional suma US$ 10.219 M (+0,7%). Arándano US$ 1.992 M (+10,1%), palta US$ 1.439 M y uva US$ 1.148 M (+33,3%); alcohol etílico US$ 147 M (+81,1%).",
+      "fuente": "Midagri, nota de prensa, 15 de diciembre de 2026",
+      "url": "https://www.gob.pe/institucion/midagri/noticias/1488494-midagri-agroexportaciones-alcanzan-casi-us-12-mil-millones-y-mas-de-100-mercados",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "El diésel en Bolivia baja por cuarta vez consecutiva, a Bs 17,67 por litro",
+      "resumen": "La ANH fijó el diésel en Bs 17,67 por litro desde el 15/12, 16 centavos menos (−0,90%) que el precio vigente desde el 10/12 (Bs 17,83). Es el cuarto ajuste a la baja en menos de un mes bajo el mecanismo del DS 5716.",
+      "fuente": "ANH, vía Los Tiempos, 15 de diciembre de 2026",
+      "url": "https://www.lostiempos.com/actualidad/economia/20261215/diesel-vuelve-bajar-bs-1767-16-centavos-menos-anh",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "Brasil cosecha 5 millones de toneladas de trigo, 36,7% menos que el año pasado",
+      "resumen": "La Conab (15/12) estima la cosecha de trigo de 2026 en 4,99 Mt (−36,7%), con área de 1,92 M ha (−21,6%) y rendimiento de 2.602 kg/ha (−19,2%), por lluvias, heladas y granizo en el Sur. Brasil necesitará importar más.",
+      "fuente": "Conab, 3.er levantamiento de la cosecha 2026/27, 15 de diciembre de 2026",
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/e-book_boletim-de-safras-3o-levantamento_2026.pdf",
+      "vertical": "cereales",
+      "pais": "BR",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "El Paraná pasará el verano en aguas altas: 5,30 metros en Rosario hacia febrero",
+      "resumen": "El INA prevé que el Paraná en Rosario, hoy cerca de 5 m (1,7 m sobre su promedio de diciembre), llegue a unos 5,30 m entre fines de enero y febrero, en el umbral de evacuación. El río Paraguay recibió excesos de más de 200 mm.",
+      "fuente": "INA (Juan Borús), vía Agrofy News, 11 de diciembre de 2026",
+      "url": "https://news.agrofy.com.ar/noticia/217182/rio-parana-llegaria-umbral-evacuacion-rosario-preven-530-metros-febrero",
+      "vertical": "logistica",
+      "pais": "LATAM",
+      "impacto": "medio",
+      "score": 6.7
+    }
+  ]
+}

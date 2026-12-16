@@ -6,7 +6,7 @@ tipo: analisis-ejecutivo
 vertical: clima
 pais: PE
 score: 7.7
-destacado: true
+destacado: false
 lectura: "Para esta casa, el cambio del 14 de diciembre no es de intensidad sino de duración. Un mes más de El Niño extraordinario cae justo sobre la cosecha de mango, el cierre de la uva del norte y la preparación de la primera temporada de anchoveta. La cuenta del Niño ya no es de 2026: es de la primera mitad de 2027."
 cifras:
   - label: "Fase extraordinaria de El Niño costero"

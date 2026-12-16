@@ -1,19 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,54",
+      "valor": "12,41",
       "unidad": "US$/bu",
-      "cambio": -0.8,
+      "cambio": -1.1,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 14/12 de 12,54 US$/bu según TradingEconomics (1.244,88 + 9,12 = 1.254,00 ¢); coincide con el Informe Diario SAGyP (460,77 US$/t ÷ 36,7437 = 12,5401; −3,77 US$/t). SAGyP: segunda rueda en baja por clima benigno en Brasil (siembra 96% según una consultora privada) y dólar firme; el mercado espera la cumbre del G20 en Miami. Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "Chicago (ene-27): cierre del 15/12 de 12,405 US$/bu según TradingEconomics (1.242,32 − 1,82 = 1.240,50 ¢); coincide con el Informe Diario SAGyP (455,81 US$/t ÷ 36,7437 = 12,4051; −4,96 US$/t). SAGyP: tercera baja seguida por dólar firme, Brent −2,0% y aceite de soya −2,2%; la Conab recortó la exportación brasileña de 2027 de 117,97 a 114,9 Mt. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        12.0475,
         12.03,
         11.9325,
         11.81,
@@ -42,21 +41,21 @@
         12.695,
         12.72,
         12.6425,
-        12.54
+        12.54,
+        12.405
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,71",
+      "valor": "2,73",
       "unidad": "US$/lb",
-      "cambio": -0.9,
+      "cambio": 0.7,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 14/12 de 270,70 ¢/lb despejado de TradingEconomics (273,17 − 2,47 = 270,70; sin lectura directa del settle). Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "ICE (mar-27): cierre del 15/12 de 272,70 ¢/lb despejado de TradingEconomics (267,07 + 5,63 = 272,70; sin lectura directa del settle). Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        2.921,
         2.8395,
         2.7975,
         2.7715,
@@ -85,21 +84,21 @@
         2.75,
         2.7555,
         2.731,
-        2.707
+        2.707,
+        2.727
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "17,77",
+      "valor": "17,45",
       "unidad": "¢/lb",
-      "cambio": 1.1,
+      "cambio": -1.8,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 14/12 de 17,77 ¢/lb despejado de TradingEconomics (17,48 + 0,29 = 17,77; sin lectura directa del settle). Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "ICE (mar-27): cierre del 15/12 de 17,45 ¢/lb despejado de TradingEconomics (17,57 − 0,12 = 17,45; sin lectura directa del settle). Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        19.06,
         18.33,
         18.47,
         18.56,
@@ -128,21 +127,21 @@
         17.7,
         17.45,
         17.57,
-        17.77
+        17.77,
+        17.45
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.288",
+      "valor": "5.174",
       "unidad": "US$/t",
-      "cambio": 2.4,
+      "cambio": -2.2,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY (mar-27): cierre del 14/12 de 5.288 US$/t despejado de TradingEconomics (5.178,57 + 109,43 = 5.288; sin lectura directa del settle). Contexto: Reuters (09/12) prevé llegadas a puerto de Costa de Marfil bajo 1 Mt en la cosecha principal. Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "ICE NY (mar-27): cierre del 15/12 de 5.174 US$/t despejado de TradingEconomics (5.174,37 − 0,37 = 5.174; sin lectura directa del settle). Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        5435.0,
         5414.0,
         5456.0,
         5181.0,
@@ -171,21 +170,21 @@
         5401,
         5215,
         5164,
-        5288
+        5288,
+        5174
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,45",
+      "valor": "4,44",
       "unidad": "US$/bu",
-      "cambio": 0.2,
+      "cambio": -0.3,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 14/12 de 4,45 US$/bu según TradingEconomics (445,4868 − 0,49 = 445,00 ¢); coincide con el Informe Diario SAGyP (175,19 US$/t ÷ 39,3683 = 4,4500; +0,39 US$/t). Rotación: la posición diciembre venció el 14/12 (cerró en 167,41 US$/t); desde hoy el panel sigue marzo. El cambio se calcula dentro de marzo (4,44 el 11/12), no contra el último punto de diciembre de la serie. SAGyP: rueda dispar, dólar en su nivel más alto en 21 meses",
-      "asOf": "2026-12-14",
+      "fuente": "Chicago (mar-27): cierre del 15/12 de 4,4375 US$/bu según TradingEconomics (439,7252 + 4,02 = 443,75 ¢); coincide con el Informe Diario SAGyP (174,70 US$/t ÷ 39,3683 = 4,4376; −0,49 US$/t). SAGyP: rueda de pocos cambios; sostén por el avance de la ley agrícola de EE.UU. que habilitaría el E15 todo el año. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        4.4825,
         4.425,
         4.4425,
         4.4,
@@ -214,21 +213,21 @@
         4.3925,
         4.3175,
         4.2725,
-        4.45
+        4.45,
+        4.4375
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,57",
+      "valor": "5,63",
       "unidad": "US$/bu",
-      "cambio": -0.7,
+      "cambio": 1.1,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 14/12 de 5,565 US$/bu según TradingEconomics (552,52 + 3,98 = 556,50 ¢); coincide con el Informe Diario SAGyP (204,48 US$/t ÷ 36,7437 = 5,5650; −1,38 US$/t). Rotación: la posición diciembre venció el 14/12; desde hoy el panel sigue marzo y el cambio se calcula dentro de marzo (5,6025 el 11/12). SAGyP: marzo tocó mínimo de contrato; Arabia Saudita compró 795.000 t (buscaba 595.000)",
-      "asOf": "2026-12-14",
+      "fuente": "Chicago (mar-27): cierre del 15/12 de 5,6275 US$/bu según TradingEconomics (554,79 + 7,96 = 562,75 ¢); coincide con el Informe Diario SAGyP (206,78 US$/t ÷ 36,7437 = 5,6277; +2,30 US$/t). SAGyP: suba de 1,1% tras tocar mínimo de diez meses; compra saudita de 795.000 t y licitación de Argelia. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        6.065,
         5.9975,
         5.985,
         5.9925,
@@ -257,21 +256,21 @@
         5.395,
         5.41,
         5.3475,
-        5.565
+        5.565,
+        5.6275
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "84,78",
+      "valor": "83,17",
       "unidad": "US$/bbl",
-      "cambio": 0.0,
+      "cambio": -1.9,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 14/12 de 84,78 US$/bbl despejado de TradingEconomics (83,809 + 0,97 = 84,779; sin lectura directa del settle). La Razón (14/12) reporta cierre con ligera alza. Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "ICE Brent (feb-27): cierre del 15/12 de 83,17 US$/bbl (−1,90%), el más bajo desde comienzos de agosto, según La Razón con AFP; coincide con el despeje de TradingEconomics (84,380 − 1,21 = 83,17). La OPEP bajó por séptima vez su previsión de demanda de 2026. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        104.77,
         103.6,
         94.62,
         98.29,
@@ -300,21 +299,21 @@
         89.7,
         90.18,
         84.77,
-        84.78
+        84.78,
+        83.17
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "348,80",
+      "valor": "345,10",
       "unidad": "US$/t",
       "cambio": -1.1,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (14/12: 348,80; anterior 352,80; −4,00). May-27 335,10. Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (15/12: 345,10; anterior 348,80; −3,70). May-27 330,40. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        365.8,
         366.9,
         361.5,
         359.5,
@@ -343,21 +342,21 @@
         357.2,
         354.3,
         352.8,
-        348.8
+        348.8,
+        345.1
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "185,80",
+      "valor": "184,90",
       "unidad": "US$/t",
-      "cambio": -0.4,
+      "cambio": -0.5,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. DIC2026 vía Informe Diario SAGyP (14/12: 185,80; anterior 186,50; −0,70). Ene-27 186,50; mar-27 182,00. Chicago dic cerró su último día en 167,41 US$/t. Cambio contra el cierre del 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "Matba-Rofex pos. DIC2026 vía Informe Diario SAGyP (15/12: 184,90; anterior 185,80; −0,90). Ene-27 185,10; mar-27 182,00. Cambio contra el cierre del 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        189.0,
         189.0,
         185.0,
         184.0,
@@ -386,7 +385,8 @@
         186.0,
         185.0,
         186.5,
-        185.8
+        185.8,
+        184.9
       ]
     },
     {
@@ -429,15 +429,14 @@
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.239",
+      "valor": "3.223",
       "unidad": "pts",
-      "cambio": -0.2,
+      "cambio": -0.5,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange vía TradingEconomics (14/12: 3.239, −8 puntos, −0,25%; 11/12: 3.247). +10,9% en el último mes según TE. Cambio diario 3.247 → 3.239",
-      "asOf": "2026-12-14",
+      "fuente": "Baltic Exchange vía TradingEconomics (15/12: 3.223 puntos; TE lo marca sin variación diaria, mientras la serie propia registraba 3.239 el 14/12; +10,3% en el último mes según TE). Cambio contra la serie propia (14/12)",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        2590,
         2694,
         2740,
         2805,
@@ -466,21 +465,21 @@
         3357,
         3273,
         3247,
-        3239
+        3239,
+        3223
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "105,92",
+      "valor": "105,72",
       "unidad": "pts",
-      "cambio": 0.4,
+      "cambio": -0.2,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: cierre del 14/12 de 105,92 (dato 'Previous' de la página del 15/12, que operaba en 106,02). SAGyP (14/12): el dólar opera cerca de su nivel más alto en 21 meses antes de las decisiones de varios bancos centrales esta semana. Cambio contra el 11/12",
-      "asOf": "2026-12-14",
+      "fuente": "TradingEconomics: cierre del 15/12 de 105,72 (dato 'Previous' de la página del 16/12, que operaba en 106,33). Cambio contra el 14/12",
+      "asOf": "2026-12-15",
       "verificado": true,
       "serie": [
-        101.88,
         101.7455,
         101.87,
         101.57,
@@ -509,7 +508,8 @@
         104.65,
         105.67,
         105.51,
-        105.92
+        105.92,
+        105.72
       ]
     },
     {
