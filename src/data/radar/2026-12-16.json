@@ -19,7 +19,7 @@
       "vertical": "biocombustibles",
       "pais": "BR",
       "impacto": "medio",
-      "score": 7.1
+      "score": 7.0
     },
     {
       "titular": "La Cámara de EE.UU. aprueba la ley agrícola con E15 todo el año; falta el Senado",
@@ -29,7 +29,7 @@
       "vertical": "biocombustibles",
       "pais": "US",
       "impacto": "medio",
-      "score": 7.1
+      "score": 6.5
     },
     {
       "titular": "La IEA recorta la oferta de petróleo de 2027 pero mantiene el superávit",
@@ -39,7 +39,7 @@
       "vertical": "energia",
       "pais": "GLOBAL",
       "impacto": "medio",
-      "score": 7.0
+      "score": 6.4
     },
     {
       "titular": "El Brent cierra en su nivel más bajo desde agosto y arrastra al aceite de soya",
@@ -49,7 +49,7 @@
       "vertical": "energia",
       "pais": "GLOBAL",
       "impacto": "medio",
-      "score": 6.9
+      "score": 6.3
     },
     {
       "titular": "El agro peruano suma US$ 11.489 millones a octubre; el alcohol etílico crece 81%",
@@ -59,7 +59,7 @@
       "vertical": "macro",
       "pais": "PE",
       "impacto": "medio",
-      "score": 6.9
+      "score": 6.2
     },
     {
       "titular": "El diésel en Bolivia baja por cuarta vez consecutiva, a Bs 17,67 por litro",
@@ -69,7 +69,7 @@
       "vertical": "energia",
       "pais": "BO",
       "impacto": "medio",
-      "score": 6.8
+      "score": 6.0
     },
     {
       "titular": "Brasil cosecha 5 millones de toneladas de trigo, 36,7% menos que el año pasado",
@@ -79,7 +79,7 @@
       "vertical": "cereales",
       "pais": "BR",
       "impacto": "medio",
-      "score": 6.8
+      "score": 5.8
     },
     {
       "titular": "El Paraná pasará el verano en aguas altas: 5,30 metros en Rosario hacia febrero",
@@ -89,7 +89,7 @@
       "vertical": "logistica",
       "pais": "LATAM",
       "impacto": "medio",
-      "score": 6.7
+      "score": 5.8
     }
   ]
 }
