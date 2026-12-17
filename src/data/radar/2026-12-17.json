@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-12-17",
+  "items": [
+    {
+      "titular": "El dólar fuerte lleva al trigo y al maíz de Chicago a mínimos de contrato",
+      "resumen": "El 16/12 el trigo de marzo cayó 2,9% a 200,71 US$/t y el maíz 1,4% a 172,33 US$/t, ambos en mínimo de contrato. La SAGyP lo atribuye al dólar en máximos de 21 meses (DXY 106,62) tras la suba de tasas de la Fed del 09/12 y al buen clima en Sudamérica.",
+      "fuente": "Informe Diario del Mercado de Granos, SAGyP, 16 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "cereales",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "Santa Cruz produjo 18 millones de toneladas en 2026 y el pollo sumó 11%",
+      "resumen": "La CAO presentó el 16/12 su balance anual: 18,09 Mt de producción agropecuaria (+11,46%) en 3,238 M ha (+5,26%). El pollo llegó a 431.000 t (+11%), el huevo pasó los 1.000 millones de unidades (+16%) y las exportaciones de enero a octubre sumaron US$ 1.619 M (+22%).",
+      "fuente": "El Mundo (Bolivia), con el informe anual de la CAO, 16 de diciembre de 2026",
+      "url": "https://elmundo.com.bo/agro-cruceno-produjo-1809-millones-de-toneladas-de-alimentos-en-2026/",
+      "vertical": "proteina-animal",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "El G20 de Miami cierra sin extender la tregua comercial entre EE.UU. y China",
+      "resumen": "La cumbre terminó el 15/12 sin anuncio formal de extensión de la tregua, que vence el 10/01/2027. La SAGyP señaló el 16/12 que la falta de anuncios concretos de China decepcionó al mercado de soja; la posición enero cerró en 456,36 US$/t (+0,1%).",
+      "fuente": "Latin Times, 16 de diciembre de 2026; Informe Diario SAGyP, 16 de diciembre de 2026",
+      "url": "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "El Brent salta 3,6% por ataques a petroleros y arrastra al aceite de soya",
+      "resumen": "El Brent cerró el 16/12 en 86,18 US$/bbl (+3,01), su mayor suba diaria desde comienzos de noviembre, por ataques a petroleros en el Golfo y una baja de inventarios de crudo de EE.UU. En Chicago, el aceite de soya de enero subió 3,0% a 1.234,14 US$/t.",
+      "fuente": "investingLive y Global Eye 24, 16 de diciembre de 2026; SAGyP para el aceite de soya",
+      "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El maíz argentino rota a enero y cede 1,1% en Matba",
+      "resumen": "Con la posición diciembre fuera del informe, el maíz Matba enero 2027 cerró el 16/12 en 183,00 US$/t (−2,10) y marzo en 181,50. La soja enero subió a 345,50 US$/t (+0,40) y mayo a 331,70 US$/t (+1,30).",
+      "fuente": "Matba-Rofex vía Informe Diario SAGyP, 16 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "cereales",
+      "pais": "AR",
+      "impacto": "bajo",
+      "score": 5.4
+    },
+    {
+      "titular": "Paraguay avanza con Japón para exportar carne bovina y lengua",
+      "resumen": "Senacsa y el Ministerio de Agricultura de Japón (MAFF) revisaron por videoconferencia la vacunación contra la fiebre aftosa y la trazabilidad (SIAP). Las respuestas paraguayas de noviembre están en evaluación; el paso siguiente es el análisis de riesgo.",
+      "fuente": "La Nación (Paraguay), 16 de diciembre de 2026",
+      "url": "https://www.lanacion.com.py/negocios/2026/12/16/paraguay-avanza-en-las-gestiones-para-exportar-carne-bovina-a-japon/",
+      "vertical": "proteina-animal",
+      "pais": "PY",
+      "impacto": "bajo",
+      "score": 5.3
+    }
+  ]
+}
