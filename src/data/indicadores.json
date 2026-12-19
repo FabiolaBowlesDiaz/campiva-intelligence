@@ -1,20 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-19",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,42",
+      "valor": "12,71",
       "unidad": "US$/bu",
-      "cambio": 0.1,
+      "cambio": 0.9,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 16/12 de 12,42 US$/bu según TradingEconomics (1.253,40 − 11,40 = 1.242,00 ¢); coincide con el Informe Diario SAGyP (456,36 US$/t ÷ 36,7437 = 12,4201; +0,55 US$/t). SAGyP: rueda dispar; presión del dólar firme y del buen clima en Sudamérica, sin anuncios de China en el G20; el salto del petróleo llevó al aceite de soya a +3,0%. Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "Chicago (ene-27): cierre del 18/12 de 12,7125 US$/bu (+11¾ ¢) según Brownfield; coincide con TradingEconomics (1.271,25; cambio diario +11,75). Cierre del 17/12 de 12,595 US$/bu (+1,4%) según el Informe Diario SAGyP (462,79 US$/t ÷ 36,7437 = 12,595), que lo atribuye al Brent (+3,7%) y al aceite de soja (+3,4%). TFM (18/12): ventas semanales de 37,7 M bu con China como principal comprador. Suba de 33 ¢ en dos ruedas. Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        11.9325,
-        11.81,
         11.89,
         11.8225,
         12.245,
@@ -42,22 +40,22 @@
         12.6425,
         12.54,
         12.405,
-        12.42
+        12.42,
+        12.595,
+        12.7125
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,73",
+      "valor": "2,86",
       "unidad": "US$/lb",
-      "cambio": -0.1,
+      "cambio": 2.6,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 16/12 de 272,50 ¢/lb despejado de TradingEconomics (279,18 − 6,68 = 272,50; sin lectura directa del settle). Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "ICE (mar-27): cierre del 18/12 de 286,30 ¢/lb y del 17/12 de 279,10 ¢/lb, despejados de TradingEconomics (Actual 286,30; cambio diario +7,20; sin lectura directa del settle). +5,1% en dos ruedas. Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        2.7975,
-        2.7715,
         2.8,
         2.736,
         2.714,
@@ -85,22 +83,22 @@
         2.731,
         2.707,
         2.727,
-        2.725
+        2.725,
+        2.791,
+        2.863
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "17,55",
+      "valor": "17,75",
       "unidad": "¢/lb",
-      "cambio": 0.6,
+      "cambio": -0.1,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 16/12 de 17,55 ¢/lb despejado de TradingEconomics (17,66 − 0,11 = 17,55; sin lectura directa del settle). Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "ICE (mar-27): cierre del 18/12 de 17,75 ¢/lb y del 17/12 de 17,76 ¢/lb, despejados de TradingEconomics (Actual 17,75; cambio diario −0,01; sin lectura directa del settle). Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        18.47,
-        18.56,
         18.24,
         18.21,
         18.09,
@@ -128,22 +126,22 @@
         17.57,
         17.77,
         17.45,
-        17.55
+        17.55,
+        17.76,
+        17.75
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.195",
+      "valor": "5.575",
       "unidad": "US$/t",
-      "cambio": 0.4,
+      "cambio": 3.3,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY (mar-27): cierre del 16/12 de 5.195 US$/t despejado de TradingEconomics (5.331,86 − 136,86 = 5.195; sin lectura directa del settle). Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "ICE NY (mar-27): cierre del 18/12 de 5.575 US$/t y del 17/12 de 5.398 US$/t, despejados de TradingEconomics (Actual 5.575; cambio diario +177; sin lectura directa del settle). +7,3% en dos ruedas. Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        5456.0,
-        5181.0,
         5155.0,
         5004.0,
         4871.0,
@@ -171,22 +169,22 @@
         5164,
         5288,
         5174,
-        5195
+        5195,
+        5398,
+        5575
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,38",
+      "valor": "4,41",
       "unidad": "US$/bu",
-      "cambio": -1.4,
+      "cambio": -0.1,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 16/12 de 4,3775 US$/bu según TradingEconomics (439,088 − 1,34 = 437,75 ¢); coincide con el Informe Diario SAGyP (172,33 US$/t ÷ 39,3683 = 4,3774; −2,36 US$/t). SAGyP: −1,4% y mínimo de contrato por el dólar firme y el buen clima en Sudamérica; la venta de 500.000 t a México no frenó la baja. Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "Chicago (mar-27): cierre del 18/12 de 4,4125 US$/bu (−¼ ¢) según Brownfield y TradingEconomics. Cierre del 17/12 de 4,415 US$/bu según el Informe Diario SAGyP (173,81 US$/t ÷ 39,3683 = 4,4150; +0,7%), que lo explica por la pausa del dólar y coberturas de fondos vendidos tras el mínimo de contrato. Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        4.4425,
-        4.4,
         4.415,
         4.3925,
         4.49,
@@ -214,22 +212,22 @@
         4.2725,
         4.45,
         4.4375,
-        4.3775
+        4.3775,
+        4.415,
+        4.4125
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,46",
+      "valor": "5,51",
       "unidad": "US$/bu",
-      "cambio": -2.9,
+      "cambio": -0.4,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 16/12 de 5,4625 US$/bu según TradingEconomics (547,53 − 1,28 = 546,25 ¢); coincide con el Informe Diario SAGyP (200,71 US$/t ÷ 36,7437 = 5,4624; −6,06 US$/t). SAGyP: −2,9% y nuevo mínimo de contrato; dólar en máximos de 21 meses y cosecha del hemisferio sur. Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "Chicago (mar-27): cierre del 18/12 de 5,505 US$/bu (−2 ¢) según Brownfield y TradingEconomics. Cierre del 17/12 de 5,525 US$/bu según el Informe Diario SAGyP (203,01 US$/t ÷ 36,7437 = 5,525; +0,9%, rebote desde mínimo de contrato). Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        5.985,
-        5.9925,
         5.9125,
         5.88,
         5.9275,
@@ -257,22 +255,22 @@
         5.3475,
         5.565,
         5.6275,
-        5.4625
+        5.4625,
+        5.525,
+        5.505
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "86,18",
+      "valor": "90,02",
       "unidad": "US$/bbl",
-      "cambio": 3.6,
+      "cambio": 0.4,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 16/12 de 86,18 US$/bbl (+3,01) según Global Eye 24; coincide con el despeje de TradingEconomics (88,863 − 2,68 = 86,18). investingLive (16/12): mayor suba diaria desde comienzos de noviembre, por ataques a petroleros en el Golfo y una baja inesperada de inventarios de crudo de EE.UU. Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "ICE Brent (feb-27): cierre del 18/12 de 90,02 US$/bbl (+0,36; +6,2% en la semana) según The Nation con datos de Reuters; coincide con TradingEconomics (Actual 90,02; cambio +0,36). Cierre del 17/12 de 89,66 (despeje de TE; Admiral Markets cita el mismo settle). Suba semanal atribuida a ataques a petroleros en el Golfo. Cambio contra el cierre del 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        94.62,
-        98.29,
         98.32,
         92.57,
         91.49,
@@ -300,21 +298,22 @@
         84.77,
         84.78,
         83.17,
-        86.18
+        86.18,
+        89.66,
+        90.02
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "345,50",
+      "valor": "347,50",
       "unidad": "US$/t",
-      "cambio": 0.1,
+      "cambio": 0.6,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (16/12: 345,50; anterior 345,10; +0,40). May-27 331,70. Cambio contra el cierre del 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (17/12: 347,50; anterior 345,50; +2,00). May-27 333,50. El informe del 18/12 no estaba publicado al cierre de la corrida. Cambio contra el cierre del 16/12",
+      "asOf": "2026-12-17",
       "verificado": true,
       "serie": [
-        361.5,
         359.5,
         356.0,
         356.2,
@@ -343,21 +342,21 @@
         352.8,
         348.8,
         345.1,
-        345.5
+        345.5,
+        347.5
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "183,00",
+      "valor": "181,50",
       "unidad": "US$/t",
-      "cambio": -1.1,
+      "cambio": -0.8,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (16/12: 183,00; anterior 185,10; −2,10). Rota desde DIC2026, que ya no figura en el informe del 16/12 (la serie anterior seguía DIC2026). Mar-27 181,50. Cambio contra el anterior de ENE2027",
-      "asOf": "2026-12-16",
+      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (17/12: 181,50; anterior 183,00; −1,50). Mar-27 181,40. El informe del 18/12 no estaba publicado al cierre de la corrida. Cambio contra el cierre del 16/12",
+      "asOf": "2026-12-17",
       "verificado": true,
       "serie": [
-        185.0,
         184.0,
         184.0,
         183.0,
@@ -386,18 +385,19 @@
         186.5,
         185.8,
         184.9,
-        183.0
+        183.0,
+        181.5
       ]
     },
     {
       "id": "drewry-wci",
       "nombre": "Drewry WCI",
-      "valor": "4.358",
+      "valor": "4.609",
       "unidad": "US$/FEU",
-      "cambio": 1.2,
+      "cambio": 5.8,
       "cambioLabel": "semanal",
-      "fuente": "Drewry World Container Index (10/12: +1%, por Asia–Europa: Shanghai–Rotterdam 4.244 (+6%) y Shanghai–Génova 5.793 (+4%) US$/FEU; las navieras empujan subas FAK a mitad de diciembre antes de la renovación de contratos). Cambio contra la serie propia (03/12)",
-      "asOf": "2026-12-10",
+      "fuente": "Drewry World Container Index (17/12: +6%, tercera suba semanal seguida y máximo desde julio de 2026; Shanghai–Rotterdam 4.869 (+15%) y Shanghai–Génova 6.670 (+15%) US$/FEU; Shanghai–Los Ángeles 6.316 (−3%)). Cambio contra la serie propia (10/12)",
+      "asOf": "2026-12-17",
       "verificado": true,
       "serie": [
         4530,
@@ -423,22 +423,21 @@
         4176,
         4032,
         4308,
-        4358
+        4358,
+        4609
       ]
     },
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.193",
+      "valor": "3.172",
       "unidad": "pts",
-      "cambio": -0.9,
+      "cambio": 0.0,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange vía TradingEconomics (16/12: 3.193 puntos; TE lo marca sin variación diaria, mientras la serie propia registraba 3.223 el 15/12; +10,4% en el último mes según TE). Cambio contra la serie propia (15/12)",
-      "asOf": "2026-12-16",
+      "fuente": "Baltic Exchange vía TradingEconomics (18/12: 3.172 puntos, −1; 17/12: 3.173). Cambio contra el 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        2740,
-        2805,
         2854,
         2862,
         2959,
@@ -466,22 +465,22 @@
         3247,
         3239,
         3223,
-        3193
+        3193,
+        3173,
+        3172
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "106,62",
+      "valor": "106,44",
       "unidad": "pts",
-      "cambio": 0.9,
+      "cambio": 0.4,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: cierre del 16/12 de 106,62 (dato 'Previous' de la página del 17/12, que operaba en 106,21). SAGyP lo ubica en máximos de 21 meses tras las proyecciones restrictivas de la Reserva Federal. Cambio contra el 15/12",
-      "asOf": "2026-12-16",
+      "fuente": "TradingEconomics: cierre del 18/12 de 106,44 (+0,37%); el 17/12 cerró en ~106,05 (despeje del %, aproximado), en la pausa del rally que la SAGyP describe tras el máximo de 21 meses del 16/12. Cambio contra el 17/12",
+      "asOf": "2026-12-18",
       "verificado": true,
       "serie": [
-        101.87,
-        101.57,
         101.55,
         102.3,
         101.64,
@@ -509,7 +508,9 @@
         105.51,
         105.92,
         105.72,
-        106.62
+        106.62,
+        106.05,
+        106.44
       ]
     },
     {

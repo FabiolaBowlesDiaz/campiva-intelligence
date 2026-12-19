@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-18",
+  "items": [
+    {
+      "titular": "El flete de contenedores Asia–Europa salta 15% y el índice global vuelve a su máximo desde julio",
+      "resumen": "El Drewry WCI subió 6% el 17/12 a 4.609 US$/FEU, su tercera suba semanal seguida. Shanghai–Rotterdam pasó a 4.869 US$/FEU (+15%) y Shanghai–Génova a 6.670 US$/FEU (+15%), en la antesala de la renovación de contratos anuales.",
+      "fuente": "Drewry World Container Index, 17 de diciembre de 2026",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "vertical": "logistica",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.9
+    },
+    {
+      "titular": "La soja de Chicago sube 33 centavos en dos ruedas con el petróleo y la demanda de exportación",
+      "resumen": "El 17/12 la soja enero subió 1,4% a 462,79 US$/t, arrastrada por el Brent (+3,7%) y el aceite de soja (+3,4%), según la SAGyP. El 18/12 cerró en 12,71¼ US$/bu (+11¾ ¢), con ventas semanales de EE.UU. de 37,7 M bu y China como principal comprador.",
+      "fuente": "Informe Diario SAGyP, 17 de diciembre de 2026; Brownfield y Total Farm Marketing, 18 de diciembre de 2026",
+      "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-18-2026/",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.8
+    },
+    {
+      "titular": "India produce 25% más azúcar a mitad de diciembre y el azúcar crudo de Nueva York no se mueve",
+      "resumen": "Al 15/12 India llevaba 9,775 Mt de azúcar de la zafra 2026/27, frente a 7,842 Mt un año antes (+24,6%); Maharashtra aporta 5,09 Mt. El azúcar #11 de marzo cerró el 18/12 en 17,75 ¢/lb, prácticamente sin cambio frente a los 17,76 del 17/12.",
+      "fuente": "CMB News con datos de la industria india vía Business Standard, 16 de diciembre de 2026; TradingEconomics para el cierre",
+      "url": "https://commodity-board.com/sugar-prices-ease-as-india-s-early-output-surges-on-ethanol-curbs",
+      "vertical": "azucar",
+      "pais": "IN",
+      "impacto": "medio",
+      "score": 6.7
+    },
+    {
+      "titular": "El trigo y el maíz rebotan desde mínimos de contrato, pero cierran la semana en baja",
+      "resumen": "El 17/12 el trigo de marzo subió 0,9% a 203,01 US$/t y el maíz 0,7% a 173,81 US$/t por la pausa del dólar y coberturas de fondos vendidos (SAGyP). El 18/12 cerraron en 5,50½ y 4,41¼ US$/bu; en la semana, −9¾ ¢ y −2¾ ¢. Las ventas de maíz de EE.UU. llevan 43% de la meta anual contra 51% habitual.",
+      "fuente": "Informe Diario SAGyP, 17 de diciembre de 2026; Pro Farmer y Total Farm Marketing, 18 de diciembre de 2026",
+      "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-18-2026/",
+      "vertical": "cereales",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "El Brent gana 6,2% en la semana y vuelve a los 90 dólares",
+      "resumen": "El Brent de febrero cerró el 18/12 en 90,02 US$/bbl (+0,36), con una suba semanal de 6,2% desde el mínimo de cuatro meses de 82,61 del 15/12. Reuters atribuye el movimiento a ataques a petroleros en el Golfo reportados por fuentes de seguridad marítima.",
+      "fuente": "The Nation (Tailandia) con datos de Reuters, 18 de diciembre de 2026",
+      "url": "https://www.nationthailand.com/news/world/40074805",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.3
+    },
+    {
+      "titular": "Perú exporta US$ 11.489 millones de productos agrarios hasta octubre, con el arándano a la cabeza",
+      "resumen": "El Midagri informó el 15/12 agroexportaciones de US$ 11.489 M en enero–octubre de 2026: no tradicionales US$ 10.219 M (+0,7%) y tradicionales US$ 1.271 M, de los cuales el café sin tostar suma US$ 1.177 M. El arándano lidera con US$ 1.992 M; el ministerio proyecta unos US$ 15.000 M al cierre del año.",
+      "fuente": "Agencia Andina con datos del Midagri, 15 de diciembre de 2026",
+      "url": "https://andina.pe/agencia/noticia-peru-agroexportaciones-alcanzan-casi-12000-millones-y-mas-100-mercados-1103837.aspx",
+      "vertical": "macro",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 6.2
+    },
+    {
+      "titular": "Bolivia crea un fondo lechero de diez años para subir el consumo de 69 a 100 litros por persona",
+      "resumen": "La Ley 'Mi Bolivia Lechera', promulgada el 18/12, crea un fondo con una asignación inicial de Bs 77,5 M tomada de saldos del ex Fondo Proleche, con asistencia técnica, mejora de la nutrición del ganado y un seguro ante sequías, inundaciones, heladas y granizo. La meta es pasar de 69 a 100 litros de leche por persona al año.",
+      "fuente": "El Mundo (Bolivia), 18 y 19 de diciembre de 2026",
+      "url": "https://elmundo.com.bo/garantizan-bs-775-millones-al-sector-productivo-lacteo/",
+      "vertical": "proteina-animal",
+      "pais": "BO",
+      "impacto": "bajo",
+      "score": 6.0
+    },
+    {
+      "titular": "El cacao sube 7% y el café 5% en dos ruedas",
+      "resumen": "El cacao de Nueva York (mar-27) pasó de 5.195 US$/t el 16/12 a 5.575 US$/t el 18/12 (+7,3%) y el arábica de 272,50 a 286,30 ¢/lb (+5,1%). Son cierres despejados de TradingEconomics; las notas sobre la causa no pudieron leerse en esta corrida.",
+      "fuente": "TradingEconomics, 18 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/commodity/cocoa",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 5.8
+    }
+  ]
+}
