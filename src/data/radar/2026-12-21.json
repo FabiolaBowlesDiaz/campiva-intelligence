@@ -1,0 +1,65 @@
+{
+  "fecha": "2026-12-21",
+  "items": [
+    {
+      "titular": "China compra 35% menos soya a Brasil en noviembre y EE.UU. vuelve a casi un tercio de sus importaciones",
+      "resumen": "China importó 6,10 Mt de soya en noviembre (−24,8% interanual), el menor noviembre desde 2018. Brasil vendió 3,79 Mt (−35%) y EE.UU. 1,72 Mt (cero un año antes): la participación de EE.UU. subió de 2,4% en octubre a 28,2% y la de Brasil bajó de 90,3% a 62,1%.",
+      "fuente": "Aduana de China (GACC) vía Business Recorder y UkrAgroConsult, 21 de diciembre de 2026",
+      "url": "https://ukragroconsult.com/en/news/us-gains-share-in-chinas-soybean-market-as-brazilian-shipments-decline/",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.0
+    },
+    {
+      "titular": "Brasil ya pone casi dos de cada tres toneladas de soya que compra la Unión Europea",
+      "resumen": "Entre el 1/07 y el 13/12 de 2026 la UE importó 352.600 t de soya de Ucrania (−43%) y unas 3,57 Mt de Brasil. La participación brasileña subió de 33,5% a 62,7% y la ucraniana bajó de 10,4% a 6,2%, a nueve días de que rija la ley europea de deforestación (EUDR).",
+      "fuente": "CMB News con datos de importación de la UE, 21 de diciembre de 2026",
+      "url": "https://commodity-board.com/soybean-prices-mixed-as-ukraine-loses-eu-share-to-brazil",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "Bolivia cambia la regla del diésel: el regulador podrá actualizar el precio según sus costos",
+      "resumen": "El Decreto Supremo 5792 (18/12) modifica el DS 5716 y faculta a la ANH a actualizar el precio final regulado del diésel cuando varíen sus componentes de costo, con vigencia desde las 00:00 del día siguiente. El decreto no fija un precio nuevo; llega tras el acuerdo con el transporte que buscaba una tarifa referencial de Bs 17,90 por litro.",
+      "fuente": "La Razón, 18 de diciembre de 2026",
+      "url": "https://larazon.bo/economia-y-empresa/2026/12/18/gobierno-cambia-el-decreto-5716-y-habilita-ajustes-al-precio-del-diesel-segun-costos/",
+      "vertical": "energia",
+      "pais": "BO",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "Argentina siembra 67,8% de su soja y el primer girasol rinde 24% más que el promedio del NEA",
+      "resumen": "Al 17/12 la soja cubre 67,8% de 17 M ha (+6,6 puntos en la semana) y la cosecha de girasol llega a 3,6% del área apta, con 20,2 qq/ha (+23,9% sobre el promedio de cinco campañas en el NEA). El sorgo baja a 640.000 ha y 2,5 Mt (antes 2,85 Mt); el trigo va al 59,5%, 13,8 puntos detrás de 2025.",
+      "fuente": "Bolsa de Cereales de Buenos Aires (Panorama Agrícola Semanal) vía El Litoral, 18 de diciembre de 2026",
+      "url": "https://www.ellitoral.com/campolitoral/bolsadecerealesdebuenosaires-sorgogranifero-siembra-nucleonorte-girasol-trigo-maiz-soja-sorgo_0_mo7AA2a2cK.html",
+      "vertical": "soya",
+      "pais": "AR",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El Niño anticipa una palta más escasa y más chica para Europa en 2027",
+      "resumen": "La World Avocado Organisation prevé menos producción en 2027 y un pico nuevo en 2028, con más fruta de calibre pequeño en Europa. Para el Perú, ProHass estima en forma preliminar una caída de hasta 45% en la palta Hass de 2027; su pronóstico más preciso llegaría entre febrero y marzo.",
+      "fuente": "Agraria.pe, 18 de diciembre de 2026, con datos de la World Avocado Organisation (14/12) y ProHass",
+      "url": "https://agraria.pe/noticias/el-nino-amenaza-la-campana-mundial-de-palta-de-2027-peru-pro-43662",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.9
+    },
+    {
+      "titular": "Perú exporta US$ 60,9 millones de aceite de palma hasta noviembre y Chile compra más de la mitad",
+      "resumen": "Entre enero y noviembre de 2026 el Perú exportó 46.539 t de aceite de palma por US$ 60,9 M FOB (~1.309 US$/t, cálculo Campiva). Chile compró US$ 35,0 M (57%), seguido de Brasil con US$ 7,9 M y Guatemala con US$ 5,7 M.",
+      "fuente": "Agrodata vía Agraria.pe, 18 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/peru-exporto-aceite-de-palma-por-us-60-9-millones-entre-ener-43664",
+      "vertical": "soya",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 4.9
+    }
+  ]
+}
