@@ -6,7 +6,7 @@ tipo: dato-estrategico
 vertical: soya
 pais: BR
 score: 7.6
-destacado: true
+destacado: false
 lectura: "Para esta casa, el dato del día no es el recorte de 3 millones de toneladas en la exportación de grano. Es que Brasil consumirá dentro de su frontera más aceite de soya del que agrega su molienda. El aceite brasileño que llega al mercado mundial se achica justo cuando Chicago y el petróleo bajan."
 cifras:
   - label: "Molienda de soya de Brasil prevista para 2027"

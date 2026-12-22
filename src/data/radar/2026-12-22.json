@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-22",
+  "items": [
+    {
+      "titular": "Brasil cosechará menos arábica en 2027 y dos casas difieren en 5,5 millones de sacas",
+      "resumen": "Sucafina proyecta la cosecha 2027/28 de Brasil en 66,95 M de sacas (−11,2%), con el arábica en 39,15 M (−20,8%). StoneX había dado 71,3 M y 44,7 M de arábica. El arábica de ICE cerró en 286,35 ¢/lb el 21/12, en máximo de seis semanas.",
+      "fuente": "Comunicaffe (21/12/2026 y 07/12/2026) y ADM Investor Services (17/12/2026), con datos de Sucafina y StoneX",
+      "url": "https://www.comunicaffe.com/arabica-futures-hit-six-week-highs-as-sucafina-forecasts-sharp-decline-in-brazils-next-arabica-crop/",
+      "vertical": "cafe",
+      "pais": "BR",
+      "impacto": "alto",
+      "score": 7.7
+    },
+    {
+      "titular": "La EUDR rige en ocho días y el 92% del café certificado en ICE aún no tiene los papeles completos",
+      "resumen": "El 18/12 el stock certificado de arábica llegó a 467.411 sacas; 432.180 son \"transition bags\", café en depósitos europeos sin la documentación completa de la ley europea de deforestación, con descuento desde 2027. El 21/12 la autoridad neerlandesa NVWA aceptó la plataforma de trazabilidad de ICE como sistema privado de control.",
+      "fuente": "Comunicaffe, 21 de diciembre de 2026 (datos de ICE y comunicado de ICE)",
+      "url": "https://www.comunicaffe.com/ices-commodity-traceability-platform-accepted-by-the-national-competent-authority-for-the-netherlands-as-a-private-control-system-for-coffee-and-cocoa-under-eu-deforestation-regulation/",
+      "vertical": "cafe",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.0
+    },
+    {
+      "titular": "El cacao sube 2,4% y llega a su precio más alto desde octubre por el viento seco en África occidental",
+      "resumen": "El cacao de Nueva York (mar-27) cerró en 5.710 US$/t el 21/12, +2,4% frente al viernes. El mercado mira el viento Harmattan en Costa de Marfil y Ghana. El freno es el stock certificado de ICE: 4.075.420 sacos, máximo de 2,75 años.",
+      "fuente": "TradingEconomics, 22 de diciembre de 2026 (cierre del 21/12 despejado del cambio diario)",
+      "url": "https://tradingeconomics.com/commodity/cocoa",
+      "vertical": "cacao",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "La soja sube por cuarta rueda seguida en Chicago y toca su máximo en más de dos meses",
+      "resumen": "El contrato de enero cerró en 12,95 US$/bu el 21/12 (+1,9% frente al viernes). La SAGyP lo atribuye al pronóstico seco en el noreste de Brasil y a la venta de 232.000 t de harina de soja a Filipinas. En Matba, la soja de enero subió de 351,60 a 357,00 US$/t.",
+      "fuente": "SAGyP, Informe Diario del Mercado de Granos, 21 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.6
+    },
+    {
+      "titular": "El Perú exportaría 55% menos mango fresco esta campaña por el calor y las lluvias en Piura",
+      "resumen": "La asociación de exportadores APEM bajó su estimación de la campaña 2026/27 de 135.000 a unas 100.000 t, 55% menos que la campaña anterior. Cita 150,4 mm de lluvia en 24 horas en Piura entre el 10 y el 11 de diciembre (Senamhi), con más hongos, plagas y campos anegados.",
+      "fuente": "Agraria.pe con datos de APEM, 21 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/apem-estima-una-caida-de-55-en-las-exportaciones-de-mango-fr-43673",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.4
+    },
+    {
+      "titular": "El Brent sube casi 9% en cuatro ruedas y cierra en 90,61 dólares",
+      "resumen": "El Brent (feb-27) cerró en 90,61 US$/bbl el 21/12, +0,7% frente al viernes y casi +9% en cuatro ruedas, según TradingEconomics, que lo atribuye a ataques a buques comerciales en Medio Oriente. El 15/12 había cerrado en 83,17, su mínimo desde agosto.",
+      "fuente": "TradingEconomics, 22 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "El Pacífico frente a Perú y Ecuador se enfría medio grado en una semana, pero El Niño sigue fuerte",
+      "resumen": "La actualización del 21/12 de la NOAA da +5,3 °C de anomalía en la región Niño 1+2 (+5,8 °C una semana antes) y +2,6 °C en Niño 3.4 (+2,5 °C). Mantiene más de 81% de probabilidad de un El Niño fuerte a muy fuerte hasta enero-marzo de 2027.",
+      "fuente": "NOAA/CPC, ENSO: Recent Evolution, Current Status and Predictions, 21 de diciembre de 2026",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+      "vertical": "clima",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.1
+    },
+    {
+      "titular": "El maíz sube 1,7% en Chicago tras el voto del Senado de EE.UU. por el E15 todo el año",
+      "resumen": "El maíz de marzo cerró en 4,49 US$/bu el 21/12. La SAGyP cita el clima en Brasil y la aprobación en el Senado de EE.UU. de la venta de gasolina con 15% de etanol durante todo el año. El mismo informe advierte que adaptar las estaciones de servicio puede demorar el efecto.",
+      "fuente": "SAGyP, Informe Diario del Mercado de Granos, 21 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "cereales",
+      "pais": "US",
+      "impacto": "medio",
+      "score": 6.0
+    },
+    {
+      "titular": "Piura suma S/ 125,9 millones en pérdidas agrícolas por las lluvias entre agosto y noviembre",
+      "resumen": "La Dirección Regional Agraria de Piura reporta 8.536 hectáreas de cultivos perdidas, con una producción estimada de 568.197 t. Los cultivos más afectados son banano orgánico, arroz, tamarindo y mango ciruelo; las provincias con más daño son Sullana, Paita y Ayabaca.",
+      "fuente": "Agraria.pe con datos de la DRA Piura, 21 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/piura-entre-agosto-y-noviembre-perdidas-al-sector-agricola-s-43679",
+      "vertical": "clima",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 5.8
+    },
+    {
+      "titular": "Colombia y EE.UU. acuerdan ampliar las exenciones arancelarias; el café ya estaba exento",
+      "resumen": "El acuerdo marco anunciado el 16/12 subiría de 69% a 81% la parte de las exportaciones colombianas a EE.UU. exenta de aranceles recíprocos. EE.UU. compró 3,91 M de sacas de café colombiano entre enero y octubre de 2026 (40,9% del total; −6,4% interanual), según la FNC.",
+      "fuente": "Comunicaffe, 21 de diciembre de 2026, con datos de la Federación Nacional de Cafeteros",
+      "url": "https://www.comunicaffe.com/us-tariffs-colombia-reaches-deal-with-washington-coffee-already-exempt/",
+      "vertical": "cafe",
+      "pais": "CO",
+      "impacto": "bajo",
+      "score": 5.6
+    }
+  ]
+}
