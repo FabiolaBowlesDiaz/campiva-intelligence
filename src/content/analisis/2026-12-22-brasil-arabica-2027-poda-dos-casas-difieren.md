@@ -6,7 +6,7 @@ tipo: analisis-ejecutivo
 vertical: cafe
 pais: BR
 score: 7.7
-destacado: true
+destacado: false
 lectura: "Para esta casa, el mercado dejó de mirar la cosecha récord que Brasil ya levantó y empezó a mirar la siguiente. Las dos proyecciones coinciden en la dirección y difieren en el tamaño de la poda. Esa diferencia, 5,5 millones de sacas de arábica, equivale a una vez y media lo que el Perú exporta en un año. El precio de la cosecha peruana de 2027 se decide en ese rango."
 cifras:
   - label: "Cosecha de Brasil 2027/28 según Sucafina"

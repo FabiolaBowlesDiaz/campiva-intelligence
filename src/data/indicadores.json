@@ -1,19 +1,18 @@
 {
   "_pipeline": "Actualizado por la corrida diaria del Campiva Intelligence Desk. Cada corrida appendea el cierre a 'serie' (máx. 30 puntos) — los sparklines aparecen solos cuando hay ≥ 2 días acumulados. Ninguna cifra entra sin fuente verificada en la misma corrida.",
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "items": [
     {
       "id": "soya-cbot",
       "nombre": "Soya CBOT",
-      "valor": "12,95",
+      "valor": "12,68",
       "unidad": "US$/bu",
-      "cambio": 1.9,
+      "cambio": -2.1,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (ene-27): cierre del 21/12 de 12,9525 US$/bu según el Informe Diario SAGyP (475,93 US$/t ÷ 36,7437 = 12,953; +1,8% en su cuenta), que coincide con TradingEconomics (Previous 1.295,25) y Yahoo Finance. Cuarta suba seguida y máximo de más de dos meses: la SAGyP la atribuye al pronóstico seco en el noreste de Brasil y a la venta de 232.000 t de harina de soja a Filipinas confirmada por el USDA. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Chicago (ene-27): cierre del 22/12 de 12,675 US$/bu según el Informe Diario SAGyP (465,73 US$/t ÷ 36,7437 = 12,675; −2,2% en su cuenta), que coincide con TradingEconomics (Previous 1.267,50) y Yahoo Finance. Devolvió la suba del 21/12, cuando había tocado el máximo desde el 9 de octubre: la SAGyP lo atribuye a la cautela antes del dato de inflación de EE.UU.; limitan la baja el calor y las lluvias irregulares en Brasil y una venta de 204.000 t a China informada por el USDA. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        11.8225,
         12.245,
         12.29,
         12.19,
@@ -42,21 +41,21 @@
         12.42,
         12.595,
         12.7125,
-        12.9525
+        12.9525,
+        12.675
       ]
     },
     {
       "id": "cafe-arabica",
       "nombre": "Café arábica ICE",
-      "valor": "2,86",
+      "valor": "2,80",
       "unidad": "US$/lb",
-      "cambio": 0.0,
+      "cambio": -2.1,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 21/12 de 286,35 ¢/lb (+0,05 ¢), despejado de TradingEconomics (Actual 287,23; cambio diario +0,88; Previous 286,35) y coincidente con Yahoo Finance; sin lectura directa del settle. Comunicaffe (21/12) confirma el cierre del 18/12 en 286,30 ¢/lb, máximo de seis semanas. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "ICE (mar-27): cierre del 22/12 de 280,40 ¢/lb (−5,95 ¢), según el Previous de TradingEconomics (Actual 287,52 el 23/12) y coincidente con Yahoo Finance; sin lectura directa del settle. Cede desde el máximo de seis semanas del 18/12 (286,30). Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        2.736,
         2.714,
         2.6465,
         2.7455,
@@ -85,21 +84,21 @@
         2.725,
         2.791,
         2.863,
-        2.8635
+        2.8635,
+        2.804
       ]
     },
     {
       "id": "azucar-11",
       "nombre": "Azúcar #11",
-      "valor": "17,56",
+      "valor": "17,42",
       "unidad": "¢/lb",
-      "cambio": -1.1,
+      "cambio": -0.8,
       "cambioLabel": "diaria",
-      "fuente": "ICE (mar-27): cierre del 21/12 de 17,56 ¢/lb (−0,19 ¢), despejado de TradingEconomics (Actual 17,49; cambio diario −0,07; Previous 17,56) y coincidente con Yahoo Finance; sin lectura directa del settle. ADM Investor Services (17/12): Centro-Sur de Brasil produjo 1,60 Mt de azúcar en la 2.ª quincena de noviembre (762.000 t un año antes). Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "ICE (mar-27): cierre del 22/12 de 17,42 ¢/lb (−0,14 ¢), según el Previous de TradingEconomics (Actual 17,74 el 23/12) y coincidente con Yahoo Finance; sin lectura directa del settle. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        18.21,
         18.09,
         18.485,
         18.22,
@@ -128,21 +127,21 @@
         17.55,
         17.76,
         17.75,
-        17.56
+        17.56,
+        17.42
       ]
     },
     {
       "id": "cacao-ny",
       "nombre": "Cacao NY",
-      "valor": "5.710",
+      "valor": "5.752",
       "unidad": "US$/t",
-      "cambio": 2.4,
+      "cambio": 0.7,
       "cambioLabel": "diaria",
-      "fuente": "ICE NY (mar-27): cierre del 21/12 de 5.710 US$/t, despejado de TradingEconomics (Actual 5.836,92; cambio diario +126,92; Previous 5.710); sin lectura directa del settle (un buscador mostró 5.742 en la página de ICE, no confirmado). TE lo atribuye al viento Harmattan en Costa de Marfil y Ghana; stock certificado de ICE en 4.075.420 sacos, máximo de 2,75 años. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "ICE NY (mar-27): cierre del 22/12 de 5.752 US$/t (+42), según el Previous de TradingEconomics (Actual 5.820,11 el 23/12); sin lectura directa del settle ni segundo testigo (Yahoo Finance no trae la serie del cacao). Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        5004.0,
         4871.0,
         5046.0,
         5204.0,
@@ -171,21 +170,21 @@
         5195,
         5398,
         5575,
-        5710
+        5710,
+        5752
       ]
     },
     {
       "id": "maiz-cbot",
       "nombre": "Maíz CBOT",
-      "valor": "4,49",
+      "valor": "4,43",
       "unidad": "US$/bu",
-      "cambio": 1.7,
+      "cambio": -1.3,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 21/12 de 4,4875 US$/bu según el Informe Diario SAGyP (176,66 US$/t ÷ 39,3683 = 4,4874; +1,6% en su cuenta), que coincide con TradingEconomics (Previous 448,75) y Yahoo Finance. La SAGyP lo explica por el clima en Brasil y la aprobación en el Senado de EE.UU. de la venta de gasolina con 15% de etanol todo el año. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Chicago (mar-27): cierre del 22/12 de 4,4275 US$/bu según el Informe Diario SAGyP (174,30 US$/t ÷ 39,3683 = 4,4274; −1,2% en su cuenta), que coincide con TradingEconomics (Previous 442,75) y Yahoo Finance. La SAGyP lo atribuye al temor a tasas más altas en EE.UU. y a los fondos vendidos; limita la baja el pronóstico de una ola de calor en Brasil. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        4.3925,
         4.49,
         4.48,
         4.425,
@@ -214,21 +213,21 @@
         4.3775,
         4.415,
         4.4125,
-        4.4875
+        4.4875,
+        4.4275
       ]
     },
     {
       "id": "trigo-cbot",
       "nombre": "Trigo CBOT",
-      "valor": "5,58",
+      "valor": "5,48",
       "unidad": "US$/bu",
-      "cambio": 1.3,
+      "cambio": -1.8,
       "cambioLabel": "diaria",
-      "fuente": "Chicago (mar-27): cierre del 21/12 de 5,575 US$/bu según el Informe Diario SAGyP (204,85 US$/t ÷ 36,7437 = 5,575; +1,2% en su cuenta), que coincide con TradingEconomics (Previous 557,50) y Yahoo Finance. La SAGyP lo atribuye a la continuidad de los ataques entre Rusia y Ucrania. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Chicago (mar-27): cierre del 22/12 de 5,475 US$/bu según el Informe Diario SAGyP (201,17 US$/t ÷ 36,7437 = 5,475; −1,6% en su cuenta), que coincide con TradingEconomics (Previous 547,50) y Yahoo Finance. La SAGyP lo atribuye a la cautela antes del índice PCE de EE.UU. y a los fondos vendidos. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        5.88,
         5.9275,
         5.995,
         5.8425,
@@ -257,21 +256,21 @@
         5.4625,
         5.525,
         5.505,
-        5.575
+        5.575,
+        5.475
       ]
     },
     {
       "id": "brent",
       "nombre": "Brent",
-      "valor": "90,61",
+      "valor": "93,90",
       "unidad": "US$/bbl",
-      "cambio": 0.7,
+      "cambio": 3.6,
       "cambioLabel": "diaria",
-      "fuente": "ICE Brent (feb-27): cierre del 21/12 de 90,61 US$/bbl (+0,59), despejado de TradingEconomics (Actual 91,796; cambio diario +1,19; Previous 90,61) y coincidente con Yahoo Finance. TE: casi +9% en cuatro ruedas por ataques a buques comerciales en Medio Oriente. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "ICE Brent (feb-27): cierre del 22/12 de 93,90 US$/bbl (+3,29; +3,6%), según Reuters vía The Nation, el Previous de TradingEconomics y Yahoo Finance. Quinta suba seguida: +12,9% desde los 83,17 del 15/12 (serie Campiva), por ataques a buques tanque en el golfo Pérsico, Basora y el mar Rojo. El 23/12 cedía cerca de 3% en la rueda (TradingEconomics), dato intradía que no entra a la serie. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        92.57,
         91.49,
         92.76,
         95.82,
@@ -300,21 +299,21 @@
         86.18,
         89.66,
         90.02,
-        90.61
+        90.61,
+        93.9
       ]
     },
     {
       "id": "soja-matba",
       "nombre": "Soja Matba (Arg.)",
-      "valor": "357,00",
+      "valor": "354,40",
       "unidad": "US$/t",
-      "cambio": 1.5,
+      "cambio": -0.7,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (21/12: 357,00; anterior 351,60; +5,40). May-27 343,20. El informe del 18/12 no se publicó: su cierre (351,60) sale de la columna \"Anterior\" del informe del 21/12. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (22/12: 354,40; anterior 357,00; −2,60). May-27 339,50. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        356.2,
         354.0,
         351.5,
         350.2,
@@ -343,21 +342,21 @@
         345.5,
         347.5,
         351.6,
-        357.0
+        357.0,
+        354.4
       ]
     },
     {
       "id": "maiz-matba",
       "nombre": "Maíz Matba (Arg.)",
-      "valor": "184,00",
+      "valor": "183,00",
       "unidad": "US$/t",
-      "cambio": 1.4,
+      "cambio": -0.5,
       "cambioLabel": "diaria",
-      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (21/12: 184,00; anterior 181,50; +2,50). Mar-27 183,00. El informe del 18/12 no se publicó: su cierre (181,50, sin cambio) sale de la columna \"Anterior\" del informe del 21/12. Cambio contra el cierre del 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Matba-Rofex pos. ENE2027 vía Informe Diario SAGyP (22/12: 183,00; anterior 184,00; −1,00). Mar-27 182,00. Cambio contra el cierre del 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        183.0,
         181.0,
         180.0,
         181.0,
@@ -386,7 +385,8 @@
         183.0,
         181.5,
         181.5,
-        184.0
+        184.0,
+        183.0
       ]
     },
     {
@@ -430,15 +430,14 @@
     {
       "id": "baltic-dry",
       "nombre": "Baltic Dry",
-      "valor": "3.251",
+      "valor": "3.277",
       "unidad": "pts",
-      "cambio": 2.5,
+      "cambio": 0.8,
       "cambioLabel": "diaria",
-      "fuente": "Baltic Exchange vía TradingEconomics (21/12: 3.251 puntos, +79; corta siete bajas seguidas; 18/12: 3.172). Cambio contra el 18/12",
-      "asOf": "2026-12-21",
+      "fuente": "Baltic Exchange vía TradingEconomics (22/12: 3.277 puntos, +26; segunda suba seguida; 21/12: 3.251). Cambio contra el 21/12",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        2862,
         2959,
         3020,
         2980,
@@ -467,21 +466,21 @@
         3193,
         3173,
         3172,
-        3251
+        3251,
+        3277
       ]
     },
     {
       "id": "dxy",
       "nombre": "Dólar DXY",
-      "valor": "106,16",
+      "valor": "106,11",
       "unidad": "pts",
-      "cambio": -0.3,
+      "cambio": 0.0,
       "cambioLabel": "diaria",
-      "fuente": "TradingEconomics: cierre del 21/12 de ~106,16 (despeje del −0,03% del 22/12, aproximado), coincidente con Yahoo Finance (106,16). Yahoo da 106,29 para el 18/12 y la serie propia (TE) 106,44. Cambio contra la serie propia (18/12)",
-      "asOf": "2026-12-21",
+      "fuente": "TradingEconomics: cierre del 22/12 de 106,11 (Previous; Actual 106,33 el 23/12). Yahoo Finance no trae el cierre del 22/12, así que no hay segundo testigo. Cambio contra la serie propia (21/12: 106,16)",
+      "asOf": "2026-12-22",
       "verificado": true,
       "serie": [
-        102.3,
         101.64,
         102.23,
         102.91,
@@ -510,7 +509,8 @@
         106.62,
         106.05,
         106.44,
-        106.16
+        106.16,
+        106.11
       ]
     },
     {

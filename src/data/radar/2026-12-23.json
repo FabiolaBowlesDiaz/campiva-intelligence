@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-23",
+  "items": [
+    {
+      "titular": "El Brent subió 13% en cinco ruedas y el diésel sigue más barato que hace un mes",
+      "resumen": "El Brent cerró en 93,90 US$/bbl el 22/12, +12,9% desde el 15/12, por los ataques a buques tanque en el Golfo. El diésel de Nueva York subió 9,2% en esas ruedas, pero vale 7,5% menos que el 23/11: el margen de la refinería bajó de 66 a 50 US$/bbl.",
+      "fuente": "Reuters vía The Nation (23/12/2026); cierres de ICE y NYMEX vía Yahoo Finance; cálculo Campiva",
+      "url": "https://www.nationthailand.com/news/world/40074950",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "alto",
+      "score": 7.6
+    },
+    {
+      "titular": "El Congreso de EE.UU. aprueba la venta de gasolina con 15% de etanol todo el año y la ley va a la firma",
+      "resumen": "El Senado aprobó la ley agrícola de cinco años por 88 votos contra 9 el 18/12; la Cámara ya la había votado. Los productores de maíz estiman hasta 1.400 millones de bushels de demanda adicional, pero el E15 se vende hoy en unas 5.500 estaciones de 35 estados.",
+      "fuente": "BioEnergy Times, con datos de Reuters y ANI, 21 de diciembre de 2026",
+      "url": "https://bioenergytimes.com/us-congress-approves-year-round-sale-of-e15-petrol-opening-new-market-for-corn-based-ethanol/",
+      "vertical": "biocombustibles",
+      "pais": "US",
+      "impacto": "medio",
+      "score": 6.7
+    },
+    {
+      "titular": "Indonesia usará 2,7 millones de toneladas más de aceite de palma en biodiésel en 2027",
+      "resumen": "La asociación indonesia de palma prevé que el consumo para biodiésel pase de 14,69 a 17,4 Mt en 2027, primer año completo de la mezcla B50. BIMB Research proyecta que la producción indonesia baje 6%, a 53,05 Mt, por El Niño. Menos palma exportable sostiene a los demás aceites.",
+      "fuente": "BioEnergy Times, con informe de BIMB Research publicado por The Star, 21 de diciembre de 2026",
+      "url": "https://bioenergytimes.com/indonesias-b50-biodiesel-programme-may-tighten-palm-oil-supplies-support-global-prices/",
+      "vertical": "biocombustibles",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.5
+    },
+    {
+      "titular": "La soja devuelve en una rueda la suba del lunes y baja 2,1% en Chicago",
+      "resumen": "El contrato de enero cerró en 12,675 US$/bu el 22/12, después de tocar el máximo desde el 9 de octubre. La SAGyP lo atribuye a la cautela antes del dato de inflación de EE.UU. El USDA informó una venta de 204.000 t a China. En Matba, la soja de enero bajó a 354,40 US$/t.",
+      "fuente": "SAGyP, Informe Diario del Mercado de Granos, 22 de diciembre de 2026",
+      "url": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000061_Informes/000003_Informe%20Diario%20del%20Mercado%20de%20Granos/000001_Informe%20Diario%20del%20Mercado%20de%20Granos-%20Actual.pdf",
+      "vertical": "soya",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.3
+    },
+    {
+      "titular": "El Perú perdió cerca de 30.000 hectáreas de cultivos por El Niño, según el Midagri",
+      "resumen": "El ministro de Desarrollo Agrario informó cerca de 30.000 hectáreas perdidas en todo el país, sobre más de tres millones sembradas. Es alrededor de 1% del área. El dato no mide la baja de rendimiento en los cultivos que siguen en pie.",
+      "fuente": "Agraria.pe, con declaraciones del Midagri, 22 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/midagri-estima-en-cerca-de-30-mil-las-hectareas-perdidas-por-43684",
+      "vertical": "clima",
+      "pais": "PE",
+      "impacto": "medio",
+      "score": 6.2
+    },
+    {
+      "titular": "Arabia Saudita exportó en octubre su mayor volumen de crudo desde febrero",
+      "resumen": "Las exportaciones sauditas subieron 16,5% en octubre, a 6,27 millones de barriles por día, según datos de JODI. Es el contrapeso de los ataques a buques tanque: hay más crudo disponible, y el riesgo está en la ruta de salida.",
+      "fuente": "The National, con datos de JODI, 22 de diciembre de 2026",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+      "vertical": "energia",
+      "pais": "GLOBAL",
+      "impacto": "medio",
+      "score": 6.0
+    },
+    {
+      "titular": "El café arábica baja 2,1% y se aleja del máximo de seis semanas",
+      "resumen": "El contrato de marzo en ICE cerró en 280,40 ¢/lb el 22/12, desde 286,35 el día anterior. El 18/12 había marcado 286,30, máximo de seis semanas, por la proyección de una cosecha brasileña menor en 2027. No se identificó una causa publicada para la baja.",
+      "fuente": "TradingEconomics (cierre previo) y Yahoo Finance, 23 de diciembre de 2026",
+      "url": "https://tradingeconomics.com/commodity/coffee",
+      "vertical": "cafe",
+      "pais": "GLOBAL",
+      "impacto": "bajo",
+      "score": 5.8
+    },
+    {
+      "titular": "La palta Hass peruana embarca 2,5% menos volumen hasta la semana 47",
+      "resumen": "El Perú exportó 705.196 t de palta Hass en 2026 hasta la semana 47, frente a 722.754 t en el mismo lapso de 2025. La nota no detalla el valor exportado.",
+      "fuente": "Agraria.pe, 22 de diciembre de 2026",
+      "url": "https://agraria.pe/noticias/exportaciones-de-palta-hass-caen-2-5-en-volumen-a-la-semana--43691",
+      "vertical": "frutas",
+      "pais": "PE",
+      "impacto": "bajo",
+      "score": 5.6
+    }
+  ]
+}
